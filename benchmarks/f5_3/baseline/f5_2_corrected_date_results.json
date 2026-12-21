@@ -1,0 +1,38 @@
+{
+  "baseline": "Frozen F5.2 implementation; source_snapshot hash-manifest verified before execution",
+  "contains_row_data": false,
+  "evaluator": "Unchanged SDMetrics KSComplement; only datetime unit normalization changed",
+  "export_authorized": false,
+  "records": [
+    {
+      "completion_status": "complete",
+      "corrected_same_metric_ns_score": 0.9257879580460225,
+      "original_mixed_unit_score": 0.0,
+      "seed": 42,
+      "source_dtype": "datetime64[s]",
+      "source_non_null_count": 444,
+      "synthetic_dtype": "datetime64[ns]",
+      "synthetic_non_null_count": 682
+    },
+    {
+      "completion_status": "complete",
+      "corrected_same_metric_ns_score": 0.9452466164794932,
+      "original_mixed_unit_score": 0.0,
+      "seed": 123,
+      "source_dtype": "datetime64[s]",
+      "source_non_null_count": 444,
+      "synthetic_dtype": "datetime64[ns]",
+      "synthetic_non_null_count": 657
+    },
+    {
+      "completion_status": "complete",
+      "corrected_same_metric_ns_score": 0.9456789082374106,
+      "original_mixed_unit_score": 0.0,
+      "seed": 2026,
+      "source_dtype": "datetime64[s]",
+      "source_non_null_count": 444,
+      "synthetic_dtype": "datetime64[ns]",
+      "synthetic_non_null_count": 641
+    }
+  ]
+}

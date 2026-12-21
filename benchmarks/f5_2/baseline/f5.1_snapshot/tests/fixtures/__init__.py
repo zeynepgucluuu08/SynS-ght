@@ -1,0 +1,1 @@
+"""Deterministic, fictional test data and its ground truth."""

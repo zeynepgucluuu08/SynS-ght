@@ -1,0 +1,5 @@
+Frozen pre-change regression suite
+Command: .venv/bin/pytest -q
+Result: 122 passed, 3 warnings, 40.25 seconds
+Date: 2026-12-17
+Network inference: none requested; existing tests use mocks/fictional fixtures.

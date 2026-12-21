@@ -1,0 +1,2719 @@
+{
+  "backend": "gaussian_copula",
+  "case": "generalization",
+  "completion_status": "complete",
+  "date_metric_corrected_ns_normalization": {
+    "completion_date": 0.9257879580460225
+  },
+  "date_metric_original_pre_fix": {
+    "completion_date": 0.0
+  },
+  "excluded_columns": {
+    "total_value": "derived"
+  },
+  "export_authorized": false,
+  "failure_code": null,
+  "failure_detail_persisted": false,
+  "final_postprocessed": {
+    "approved_constraint_violations": {
+      "quality-closed-has-date": 0,
+      "quality-derived-value": 0,
+      "quality-facility-map": 0,
+      "quality-open-missing-date": 0
+    },
+    "column_pair_trends": {
+      "completion_date|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "completion_date",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9921630814663376,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": 0.002996518792444978,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": -0.012677318274879794,
+        "target": 0.85
+      },
+      "facility|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8861111111111111,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8744444444444445,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|monthly_spend": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "monthly_spend"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6555555555555557,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|state": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9666666666666667,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7838888888888889,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "unit_price"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6555555555555557,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|units": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "units"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9333333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "monthly_spend|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9507173349668515,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": -0.05746280024463355,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": 0.0411025298216635,
+        "target": 0.85
+      },
+      "monthly_spend|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9941109421331278,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": -0.012252752459130897,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": -0.024030868192875237,
+        "target": 0.85
+      },
+      "monthly_spend|state": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9422222222222222,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "monthly_spend|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "total_value"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9902738725522694,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": 0.7297136822952364,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": 0.7102614273997752,
+        "target": 0.85
+      },
+      "monthly_spend|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "unit_price"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9999998282641811,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": 0.9943220403450699,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": 0.9943216968734321,
+        "target": 0.85
+      },
+      "monthly_spend|units": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "units"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8983333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8861111111111111,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|facility": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "facility"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9738888888888889,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8744444444444445,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|monthly_spend": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "monthly_spend"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6555555555555556,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|state": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9666666666666667,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7838888888888889,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "unit_price"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6555555555555556,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|units": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "units"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9333333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "state|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "state",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9316666666666666,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "state|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "state",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8927777777777778,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "total_value|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "total_value",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9756229858577424,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": 0.0345548522617149,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": 0.0833088805462301,
+        "target": 0.85
+      },
+      "total_value|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "total_value",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9862016423381186,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": -0.02473601188744034,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": 0.0028607034363225927,
+        "target": 0.85
+      },
+      "total_value|state": {
+        "calculation_error": null,
+        "columns": [
+          "total_value",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9194444444444444,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_price|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9466726340869009,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": -0.05873068444066084,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": 0.04792404738553723,
+        "target": 0.85
+      },
+      "unit_price|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9954339482504241,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": -0.010808619949844344,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": -0.019940723448996278,
+        "target": 0.85
+      },
+      "unit_price|state": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9377777777777778,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_price|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "total_value"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9903076719983088,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": 0.7305852102808275,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": 0.7112005542774451,
+        "target": 0.85
+      },
+      "units|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8538888888888889,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 682,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "independent_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8261111111111111,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|state": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9283333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "total_value"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9022222222222223,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "unit_price"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9016666666666666,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      }
+    },
+    "column_shapes": {
+      "completion_date": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9257879580460225,
+        "target": 0.9
+      },
+      "facility": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9738888888888889,
+        "target": 0.9
+      },
+      "independent_score": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9538888888888889,
+        "target": 0.9
+      },
+      "monthly_spend": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9727777777777777,
+        "target": 0.9
+      },
+      "segment": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9738888888888889,
+        "target": 0.9
+      },
+      "state": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9822222222222222,
+        "target": 0.9
+      },
+      "total_value": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9655555555555555,
+        "target": 0.9
+      },
+      "unit_price": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9611111111111111,
+        "target": 0.9
+      },
+      "units": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9544444444444444,
+        "target": 0.9
+      }
+    },
+    "conditional_missingness": {
+      "completion_date_missing|facility": {
+        "association_similarity": 0.9663617339448788,
+        "max_supported_probability_difference": 0.037037037037037035,
+        "source_group_support": {
+          "group_001": 205,
+          "group_002": 287,
+          "group_003": 108
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.21951219512195122,
+          "group_002": 0.2787456445993031,
+          "group_003": 0.28703703703703703
+        },
+        "source_strength": 0.03363826605512126,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 290,
+          "group_002": 454,
+          "group_003": 156
+        },
+        "synthetic_missing_rate": 0.24222222222222223,
+        "synthetic_probabilities": {
+          "group_001": 0.2206896551724138,
+          "group_002": 0.2533039647577093,
+          "group_003": 0.25
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "completion_date_missing|segment": {
+        "association_similarity": 0.9663617339448788,
+        "max_supported_probability_difference": 0.037037037037037035,
+        "source_group_support": {
+          "group_001": 205,
+          "group_002": 108,
+          "group_003": 287
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.21951219512195122,
+          "group_002": 0.28703703703703703,
+          "group_003": 0.2787456445993031
+        },
+        "source_strength": 0.03363826605512126,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 290,
+          "group_002": 156,
+          "group_003": 454
+        },
+        "synthetic_missing_rate": 0.24222222222222223,
+        "synthetic_probabilities": {
+          "group_001": 0.2206896551724138,
+          "group_002": 0.25,
+          "group_003": 0.2533039647577093
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "completion_date_missing|state": {
+        "association_similarity": 0.9999999999999999,
+        "max_supported_probability_difference": 0.0,
+        "source_group_support": {
+          "group_001": 444,
+          "group_002": 156
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.0,
+          "group_002": 1.0
+        },
+        "source_strength": 1.0,
+        "supported_groups": [
+          "group_001",
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_001": 682,
+          "group_002": 218
+        },
+        "synthetic_missing_rate": 0.24222222222222223,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 1.0
+        },
+        "synthetic_strength": 0.9999999999999999,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "completion_date_missing|units": {
+        "association_similarity": 1.0,
+        "max_supported_probability_difference": 0.09816612729234092,
+        "source_group_support": {
+          "group_001": 106,
+          "group_002": 107,
+          "group_003": 93,
+          "group_004": 97,
+          "group_005": 103,
+          "group_006": 94
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.20754716981132076,
+          "group_002": 0.27102803738317754,
+          "group_003": 0.21505376344086022,
+          "group_004": 0.28865979381443296,
+          "group_005": 0.32038834951456313,
+          "group_006": 0.2553191489361702
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 159,
+          "group_002": 143,
+          "group_003": 116,
+          "group_004": 169,
+          "group_005": 162,
+          "group_006": 151
+        },
+        "synthetic_missing_rate": 0.24222222222222223,
+        "synthetic_probabilities": {
+          "group_001": 0.23270440251572327,
+          "group_002": 0.27972027972027974,
+          "group_003": 0.2413793103448276,
+          "group_004": 0.2781065088757396,
+          "group_005": 0.2222222222222222,
+          "group_006": 0.1986754966887417
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      }
+    },
+    "joint_missingness_patterns": {
+      "completion_date|independent_score": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.26,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.0,
+          "10": 0.26,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.24222222222222223,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.0,
+          "10": 0.24222222222222223,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "facility|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "monthly_spend|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "segment|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "state|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "total_value|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "unit_price|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "units|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.24222222222222223
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7577777777777778,
+          "01": 0.24222222222222223,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      }
+    },
+    "low_support_pair_metrics": [],
+    "non_null_date_distributions": {
+      "completion_date": {
+        "absolute_quantile_difference_days": [
+          2.1,
+          1.25,
+          2.0,
+          17.25,
+          9.2
+        ],
+        "interquartile_range_ratio": 0.8987341772151899,
+        "mean_absolute_quantile_difference_days": 6.36,
+        "source_non_null_count": 444,
+        "source_non_null_rate": 0.74,
+        "synthetic_non_null_count": 682,
+        "synthetic_non_null_rate": 0.7577777777777778
+      }
+    },
+    "priority_profile_associations": {
+      "facility|independent_score": {
+        "absolute_difference": 0.0030410468239941424,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.05513687866774344,
+        "source_association": 0.05513687866774344,
+        "synthetic_association": 0.052095831843749295
+      },
+      "facility|monthly_spend": {
+        "absolute_difference": 0.640755242693198,
+        "importance": "critical",
+        "profile_strength": 0.9957905234476468,
+        "source_association": 0.9957905234476468,
+        "synthetic_association": 0.35503528075444885
+      },
+      "facility|state": {
+        "absolute_difference": 0.03363826605512126,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.03363826605512126,
+        "source_association": 0.03363826605512126,
+        "synthetic_association": 0.0
+      },
+      "facility|total_value": {
+        "absolute_difference": 0.48951196718475276,
+        "importance": "critical",
+        "profile_strength": 0.7296710729060129,
+        "source_association": 0.7296710729060129,
+        "synthetic_association": 0.24015910572126006
+      },
+      "facility|unit_price": {
+        "absolute_difference": 0.6415196653073976,
+        "importance": "critical",
+        "profile_strength": 0.9984794175074944,
+        "source_association": 0.9984794175074944,
+        "synthetic_association": 0.35695975220009685
+      },
+      "facility|units": {
+        "absolute_difference": 0.04947564850366902,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.022651596986478614,
+        "source_association": 0.022651596986478614,
+        "synthetic_association": 0.07212724549014764
+      },
+      "monthly_spend|independent_score": {
+        "absolute_difference": 0.01958453704594356,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.025586903668005034,
+        "source_association": 0.025586903668005034,
+        "source_signed_association": -0.025586903668005034,
+        "synthetic_association": 0.045171440713948595,
+        "synthetic_signed_association": -0.045171440713948595
+      },
+      "monthly_spend|state": {
+        "absolute_difference": 0.07472725798326584,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.00259612341369214,
+        "source_association": 0.00259612341369214,
+        "synthetic_association": 0.07732338139695798
+      },
+      "monthly_spend|total_value": {
+        "absolute_difference": 0.017591799616265114,
+        "importance": "critical",
+        "profile_strength": 0.6502630300945944,
+        "source_association": 0.6502630300945944,
+        "source_signed_association": 0.6502630300945944,
+        "synthetic_association": 0.6326712304783293,
+        "synthetic_signed_association": 0.6326712304783293
+      },
+      "monthly_spend|unit_price": {
+        "absolute_difference": 0.00986051669042265,
+        "importance": "critical",
+        "profile_strength": 0.8427617994093272,
+        "source_association": 0.8427617994093272,
+        "source_signed_association": 0.8427617994093272,
+        "synthetic_association": 0.8329012827189045,
+        "synthetic_signed_association": 0.8329012827189045
+      },
+      "monthly_spend|units": {
+        "absolute_difference": 0.04920709861732925,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.022538417037595973,
+        "source_association": 0.022538417037595973,
+        "source_signed_association": -0.022538417037595973,
+        "synthetic_association": 0.07174551565492522,
+        "synthetic_signed_association": -0.07174551565492522
+      },
+      "segment|facility": {
+        "absolute_difference": 2.220446049250313e-16,
+        "importance": "critical",
+        "profile_strength": 1.0,
+        "source_association": 1.0,
+        "synthetic_association": 1.0000000000000002
+      },
+      "segment|independent_score": {
+        "absolute_difference": 0.0030410468239941493,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.055136878667743444,
+        "source_association": 0.055136878667743444,
+        "synthetic_association": 0.052095831843749295
+      },
+      "segment|monthly_spend": {
+        "absolute_difference": 0.640755242693198,
+        "importance": "critical",
+        "profile_strength": 0.9957905234476468,
+        "source_association": 0.9957905234476468,
+        "synthetic_association": 0.35503528075444885
+      },
+      "segment|state": {
+        "absolute_difference": 0.03363826605512126,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.03363826605512126,
+        "source_association": 0.03363826605512126,
+        "synthetic_association": 0.0
+      },
+      "segment|total_value": {
+        "absolute_difference": 0.48951196718475276,
+        "importance": "critical",
+        "profile_strength": 0.7296710729060129,
+        "source_association": 0.7296710729060129,
+        "synthetic_association": 0.24015910572126006
+      },
+      "segment|unit_price": {
+        "absolute_difference": 0.6415196653073976,
+        "importance": "critical",
+        "profile_strength": 0.9984794175074944,
+        "source_association": 0.9984794175074944,
+        "synthetic_association": 0.35695975220009685
+      },
+      "segment|units": {
+        "absolute_difference": 0.04947564850366903,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.02265159698647861,
+        "source_association": 0.02265159698647861,
+        "synthetic_association": 0.07212724549014764
+      },
+      "state|independent_score": {
+        "absolute_difference": 0.04025975698272336,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.06713117591224467,
+        "source_association": 0.06713117591224467,
+        "synthetic_association": 0.026871418929521308
+      },
+      "total_value|independent_score": {
+        "absolute_difference": 0.039391321730398325,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04774709100148899,
+        "source_association": 0.04774709100148899,
+        "source_signed_association": -0.04774709100148899,
+        "synthetic_association": 0.008355769271090661,
+        "synthetic_signed_association": 0.008355769271090661
+      },
+      "total_value|state": {
+        "absolute_difference": 0.003655834847639025,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04075538448382109,
+        "source_association": 0.04075538448382109,
+        "synthetic_association": 0.03709954963618207
+      },
+      "unit_price|independent_score": {
+        "absolute_difference": 0.005737535992019423,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0299953534455688,
+        "source_association": 0.0299953534455688,
+        "source_signed_association": -0.0299953534455688,
+        "synthetic_association": 0.024257817453549376,
+        "synthetic_signed_association": -0.024257817453549376
+      },
+      "unit_price|state": {
+        "absolute_difference": 0.07371842460480967,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0011919034577900253,
+        "source_association": 0.0011919034577900253,
+        "synthetic_association": 0.07491032806259969
+      },
+      "unit_price|total_value": {
+        "absolute_difference": 0.055279972355729234,
+        "importance": "critical",
+        "profile_strength": 0.7056249559745196,
+        "source_association": 0.7056249559745196,
+        "source_signed_association": 0.7056249559745196,
+        "synthetic_association": 0.6503449836187903,
+        "synthetic_signed_association": 0.6503449836187903
+      },
+      "units|independent_score": {
+        "absolute_difference": 0.0050574710923288815,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04669009376571516,
+        "source_association": 0.04669009376571516,
+        "source_signed_association": -0.04669009376571516,
+        "synthetic_association": 0.05174756485804404,
+        "synthetic_signed_association": 0.05174756485804404
+      },
+      "units|state": {
+        "absolute_difference": 0.01907241177038938,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.052768889535389676,
+        "source_association": 0.052768889535389676,
+        "synthetic_association": 0.033696477765000295
+      },
+      "units|total_value": {
+        "absolute_difference": 0.0229966367899771,
+        "importance": "critical",
+        "profile_strength": 0.6519234527721085,
+        "source_association": 0.6519234527721085,
+        "source_signed_association": 0.6519234527721085,
+        "synthetic_association": 0.6289268159821314,
+        "synthetic_signed_association": 0.6289268159821314
+      },
+      "units|unit_price": {
+        "absolute_difference": 0.10112299924237145,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0012824880989063029,
+        "source_association": 0.0012824880989063029,
+        "source_signed_association": 0.0012824880989063029,
+        "synthetic_association": 0.10240548734127775,
+        "synthetic_signed_association": -0.10240548734127775
+      }
+    },
+    "rare_category_behavior": {
+      "categorical_columns_evaluated": 3,
+      "category_labels_persisted": false,
+      "source_rare_category_count_support_le_10": 0,
+      "synthetic_rows_containing_at_least_one_source_rare_category": 0,
+      "synthetic_rows_with_unseen_category": 0
+    },
+    "schema": {
+      "actual_row_count": 900,
+      "logical_types_compatible": true,
+      "physical_dtypes": {
+        "completion_date": {
+          "source": "datetime64[s]",
+          "synthetic": "datetime64[ns]"
+        },
+        "facility": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "independent_score": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "monthly_spend": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "segment": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "state": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "total_value": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "unit_price": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "units": {
+          "source": "int64",
+          "synthetic": "int64"
+        }
+      },
+      "requested_row_count": 900,
+      "row_count_valid": true,
+      "same_column_names_and_order": true
+    },
+    "unscorable_column_metrics": [],
+    "unscorable_pair_metrics": []
+  },
+  "metadata_compatibility": {
+    "metadata_error_reported": [],
+    "sdv_version": "2.2.0",
+    "shared_approved_metadata_builder": true
+  },
+  "privacy_run": false,
+  "raw_backend_before_repairs": {
+    "approved_constraint_violations": {
+      "quality-closed-has-date": 124,
+      "quality-derived-value": 0,
+      "quality-facility-map": 900,
+      "quality-open-missing-date": 92
+    },
+    "column_pair_trends": {
+      "completion_date|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "completion_date",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9982603435753444,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": 0.002996518792444978,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": -0.000482794056866194,
+        "target": 0.85
+      },
+      "facility|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8722222222222222,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8705555555555555,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|monthly_spend": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "monthly_spend"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.29388888888888887,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|state": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9422222222222222,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.0016666666666667052,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "unit_price"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.22611111111111126,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "facility|units": {
+        "calculation_error": null,
+        "columns": [
+          "facility",
+          "units"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9166666666666666,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "monthly_spend|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9790597099309295,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": -0.05746280024463355,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": -0.015582220106492548,
+        "target": 0.85
+      },
+      "monthly_spend|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.985312373892821,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": -0.012252752459130897,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": -0.041628004673488796,
+        "target": 0.85
+      },
+      "monthly_spend|state": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6816666666666666,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "monthly_spend|total_value": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "monthly_spend",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "monthly_spend|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "unit_price"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9312884526124132,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": 0.9943220403450699,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": 0.8568989455698964,
+        "target": 0.85
+      },
+      "monthly_spend|units": {
+        "calculation_error": null,
+        "columns": [
+          "monthly_spend",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6733333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8805555555555555,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|facility": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "facility"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6555555555555556,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8744444444444445,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|monthly_spend": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "monthly_spend"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.30166666666666675,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|state": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9666666666666667,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.0016666666666665941,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "unit_price"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.22833333333333328,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "segment|units": {
+        "calculation_error": null,
+        "columns": [
+          "segment",
+          "units"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9333333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "state|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "state",
+          "completion_date"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7388888888888889,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "state|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "state",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8927777777777778,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "total_value|completion_date": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "total_value",
+          "completion_date"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "total_value|independent_score": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "total_value",
+          "independent_score"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "total_value|state": {
+        "calculation_error": null,
+        "columns": [
+          "total_value",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.0016666666666667052,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_price|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "completion_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9728623243623087,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": -0.05873068444066084,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": -0.004455333165278151,
+        "target": 0.85
+      },
+      "unit_price|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "independent_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.980907827350866,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": -0.010808619949844344,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": -0.04899296524811225,
+        "target": 0.85
+      },
+      "unit_price|state": {
+        "calculation_error": null,
+        "columns": [
+          "unit_price",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.566111111111111,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_price|total_value": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "unit_price",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|completion_date": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "completion_date"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8488888888888889,
+        "source_association": null,
+        "source_sample_size": 444,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 650,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|independent_score": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "independent_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8261111111111111,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|state": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9283333333333333,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|total_value": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "total_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.0016666666666667052,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|unit_price": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "unit_price"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.5650000000000001,
+        "source_association": null,
+        "source_sample_size": 600,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 900,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      }
+    },
+    "column_shapes": {
+      "completion_date": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9163270963270963,
+        "target": 0.9
+      },
+      "facility": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9894444444444445,
+        "target": 0.9
+      },
+      "independent_score": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.9538888888888889,
+        "target": 0.9
+      },
+      "monthly_spend": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.8049999999999999,
+        "target": 0.9
+      },
+      "segment": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9738888888888889,
+        "target": 0.9
+      },
+      "state": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9822222222222222,
+        "target": 0.9
+      },
+      "total_value": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": null,
+        "target": 0.9
+      },
+      "unit_price": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.7894444444444444,
+        "target": 0.9
+      },
+      "units": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.9544444444444444,
+        "target": 0.9
+      }
+    },
+    "conditional_missingness": {
+      "completion_date_missing|facility": {
+        "association_similarity": 0.9663617339448788,
+        "max_supported_probability_difference": 0.052913054047484004,
+        "source_group_support": {
+          "group_001": 205,
+          "group_002": 287,
+          "group_003": 108
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.21951219512195122,
+          "group_002": 0.2787456445993031,
+          "group_003": 0.28703703703703703
+        },
+        "source_strength": 0.03363826605512126,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 301,
+          "group_002": 440,
+          "group_003": 159
+        },
+        "synthetic_missing_rate": 0.2777777777777778,
+        "synthetic_probabilities": {
+          "group_001": 0.2724252491694352,
+          "group_002": 0.26590909090909093,
+          "group_003": 0.32075471698113206
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "completion_date_missing|segment": {
+        "association_similarity": 0.9663617339448788,
+        "max_supported_probability_difference": 0.032211942809083266,
+        "source_group_support": {
+          "group_001": 205,
+          "group_002": 108,
+          "group_003": 287
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.21951219512195122,
+          "group_002": 0.28703703703703703,
+          "group_003": 0.2787456445993031
+        },
+        "source_strength": 0.03363826605512126,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 290,
+          "group_002": 156,
+          "group_003": 454
+        },
+        "synthetic_missing_rate": 0.2777777777777778,
+        "synthetic_probabilities": {
+          "group_001": 0.2517241379310345,
+          "group_002": 0.28205128205128205,
+          "group_003": 0.29295154185022027
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "completion_date_missing|state": {
+        "association_similarity": 0.37767755978714035,
+        "max_supported_probability_difference": 0.42201834862385323,
+        "source_group_support": {
+          "group_001": 444,
+          "group_002": 156
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.0,
+          "group_002": 1.0
+        },
+        "source_strength": 1.0,
+        "supported_groups": [
+          "group_001",
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_001": 682,
+          "group_002": 218
+        },
+        "synthetic_missing_rate": 0.2777777777777778,
+        "synthetic_probabilities": {
+          "group_001": 0.18181818181818182,
+          "group_002": 0.5779816513761468
+        },
+        "synthetic_strength": 0.37767755978714035,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "completion_date_missing|units": {
+        "association_similarity": 1.0,
+        "max_supported_probability_difference": 0.08805031446540879,
+        "source_group_support": {
+          "group_001": 106,
+          "group_002": 107,
+          "group_003": 93,
+          "group_004": 97,
+          "group_005": 103,
+          "group_006": 94
+        },
+        "source_missing_rate": 0.26,
+        "source_probabilities": {
+          "group_001": 0.20754716981132076,
+          "group_002": 0.27102803738317754,
+          "group_003": 0.21505376344086022,
+          "group_004": 0.28865979381443296,
+          "group_005": 0.32038834951456313,
+          "group_006": 0.2553191489361702
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 159,
+          "group_002": 143,
+          "group_003": 116,
+          "group_004": 169,
+          "group_005": 162,
+          "group_006": 151
+        },
+        "synthetic_missing_rate": 0.2777777777777778,
+        "synthetic_probabilities": {
+          "group_001": 0.29559748427672955,
+          "group_002": 0.3076923076923077,
+          "group_003": 0.28448275862068967,
+          "group_004": 0.30177514792899407,
+          "group_005": 0.25308641975308643,
+          "group_006": 0.2251655629139073
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      }
+    },
+    "joint_missingness_patterns": {
+      "completion_date|independent_score": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.26,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.0,
+          "10": 0.26,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.2777777777777778,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.0,
+          "10": 0.2777777777777778,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "facility|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.2777777777777778,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "monthly_spend|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.2777777777777778,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "segment|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.2777777777777778,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "state|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.2777777777777778,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "total_value|completion_date": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.7222222222222222,
+          "11": 0.2777777777777778
+        },
+        "total_variation_distance": 1.0
+      },
+      "unit_price|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.2777777777777778,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      },
+      "units|completion_date": {
+        "similarity": 0.9822222222222222,
+        "source_missing_rates": [
+          0.0,
+          0.26
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.74,
+          "01": 0.26,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.2777777777777778
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.7222222222222222,
+          "01": 0.2777777777777778,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.01777777777777778
+      }
+    },
+    "low_support_pair_metrics": [
+      {
+        "minimum_support": 20,
+        "pair": "segment|total_value",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "facility|total_value",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "monthly_spend|total_value",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "units|total_value",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "unit_price|total_value",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "total_value|state",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "total_value|completion_date",
+        "source_comparable_rows": 444,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "total_value|independent_score",
+        "source_comparable_rows": 600,
+        "synthetic_comparable_rows": 0
+      }
+    ],
+    "non_null_date_distributions": {
+      "completion_date": {
+        "absolute_quantile_difference_days": [
+          3.9,
+          2.0,
+          4.5,
+          21.25,
+          19.0
+        ],
+        "interquartile_range_ratio": 0.8528481012658228,
+        "mean_absolute_quantile_difference_days": 10.129999999999999,
+        "source_non_null_count": 444,
+        "source_non_null_rate": 0.74,
+        "synthetic_non_null_count": 650,
+        "synthetic_non_null_rate": 0.7222222222222222
+      }
+    },
+    "priority_profile_associations": {
+      "facility|independent_score": {
+        "absolute_difference": 0.01280320285475861,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.05513687866774344,
+        "source_association": 0.05513687866774344,
+        "synthetic_association": 0.042333675812984826
+      },
+      "facility|monthly_spend": {
+        "absolute_difference": 0.7436262916872972,
+        "importance": "critical",
+        "profile_strength": 0.9957905234476468,
+        "source_association": 0.9957905234476468,
+        "synthetic_association": 0.25216423176034963
+      },
+      "facility|state": {
+        "absolute_difference": 0.03395969394507154,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.03363826605512126,
+        "source_association": 0.03363826605512126,
+        "synthetic_association": 0.0675979600001928
+      },
+      "facility|total_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.7296710729060129,
+        "source_association": 0.7296710729060129,
+        "synthetic_association": null
+      },
+      "facility|unit_price": {
+        "absolute_difference": 0.7826687714193371,
+        "importance": "critical",
+        "profile_strength": 0.9984794175074944,
+        "source_association": 0.9984794175074944,
+        "synthetic_association": 0.21581064608815728
+      },
+      "facility|units": {
+        "absolute_difference": 0.0866472129684956,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.022651596986478614,
+        "source_association": 0.022651596986478614,
+        "synthetic_association": 0.10929880995497422
+      },
+      "monthly_spend|independent_score": {
+        "absolute_difference": 0.02172505695073105,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.025586903668005034,
+        "source_association": 0.025586903668005034,
+        "source_signed_association": -0.025586903668005034,
+        "synthetic_association": 0.04731196061873608,
+        "synthetic_signed_association": -0.04731196061873608
+      },
+      "monthly_spend|state": {
+        "absolute_difference": 0.010830419061728316,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.00259612341369214,
+        "source_association": 0.00259612341369214,
+        "synthetic_association": 0.013426542475420456
+      },
+      "monthly_spend|total_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.6502630300945944,
+        "source_association": 0.6502630300945944,
+        "source_signed_association": 0.6502630300945944,
+        "synthetic_association": null,
+        "synthetic_signed_association": null
+      },
+      "monthly_spend|unit_price": {
+        "absolute_difference": 0.031876604220395066,
+        "importance": "critical",
+        "profile_strength": 0.8427617994093272,
+        "source_association": 0.8427617994093272,
+        "source_signed_association": 0.8427617994093272,
+        "synthetic_association": 0.8746384036297222,
+        "synthetic_signed_association": 0.8746384036297222
+      },
+      "monthly_spend|units": {
+        "absolute_difference": 0.05695620016816352,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.022538417037595973,
+        "source_association": 0.022538417037595973,
+        "source_signed_association": -0.022538417037595973,
+        "synthetic_association": 0.0794946172057595,
+        "synthetic_signed_association": -0.0794946172057595
+      },
+      "segment|facility": {
+        "absolute_difference": 0.5148404948786072,
+        "importance": "critical",
+        "profile_strength": 1.0,
+        "source_association": 1.0,
+        "synthetic_association": 0.48515950512139283
+      },
+      "segment|independent_score": {
+        "absolute_difference": 0.0030410468239941493,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.055136878667743444,
+        "source_association": 0.055136878667743444,
+        "synthetic_association": 0.052095831843749295
+      },
+      "segment|monthly_spend": {
+        "absolute_difference": 0.7879850535499511,
+        "importance": "critical",
+        "profile_strength": 0.9957905234476468,
+        "source_association": 0.9957905234476468,
+        "synthetic_association": 0.20780546989769577
+      },
+      "segment|state": {
+        "absolute_difference": 0.03363826605512126,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.03363826605512126,
+        "source_association": 0.03363826605512126,
+        "synthetic_association": 0.0
+      },
+      "segment|total_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.7296710729060129,
+        "source_association": 0.7296710729060129,
+        "synthetic_association": null
+      },
+      "segment|unit_price": {
+        "absolute_difference": 0.7939099459851506,
+        "importance": "critical",
+        "profile_strength": 0.9984794175074944,
+        "source_association": 0.9984794175074944,
+        "synthetic_association": 0.20456947152234367
+      },
+      "segment|units": {
+        "absolute_difference": 0.04947564850366903,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.02265159698647861,
+        "source_association": 0.02265159698647861,
+        "synthetic_association": 0.07212724549014764
+      },
+      "state|independent_score": {
+        "absolute_difference": 0.04025975698272336,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.06713117591224467,
+        "source_association": 0.06713117591224467,
+        "synthetic_association": 0.026871418929521308
+      },
+      "total_value|independent_score": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04774709100148899,
+        "source_association": 0.04774709100148899,
+        "source_signed_association": -0.04774709100148899,
+        "synthetic_association": null,
+        "synthetic_signed_association": null
+      },
+      "total_value|state": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04075538448382109,
+        "source_association": 0.04075538448382109,
+        "synthetic_association": null
+      },
+      "unit_price|independent_score": {
+        "absolute_difference": 0.023422252594766158,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0299953534455688,
+        "source_association": 0.0299953534455688,
+        "source_signed_association": -0.0299953534455688,
+        "synthetic_association": 0.05341760604033496,
+        "synthetic_signed_association": -0.05341760604033496
+      },
+      "unit_price|state": {
+        "absolute_difference": 0.021667216942033645,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0011919034577900253,
+        "source_association": 0.0011919034577900253,
+        "synthetic_association": 0.02285912039982367
+      },
+      "unit_price|total_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.7056249559745196,
+        "source_association": 0.7056249559745196,
+        "source_signed_association": 0.7056249559745196,
+        "synthetic_association": null,
+        "synthetic_signed_association": null
+      },
+      "units|independent_score": {
+        "absolute_difference": 0.0050574710923288815,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04669009376571516,
+        "source_association": 0.04669009376571516,
+        "source_signed_association": -0.04669009376571516,
+        "synthetic_association": 0.05174756485804404,
+        "synthetic_signed_association": 0.05174756485804404
+      },
+      "units|state": {
+        "absolute_difference": 0.01907241177038938,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.052768889535389676,
+        "source_association": 0.052768889535389676,
+        "synthetic_association": 0.033696477765000295
+      },
+      "units|total_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.6519234527721085,
+        "source_association": 0.6519234527721085,
+        "source_signed_association": 0.6519234527721085,
+        "synthetic_association": null,
+        "synthetic_signed_association": null
+      },
+      "units|unit_price": {
+        "absolute_difference": 0.06974314413674133,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0012824880989063029,
+        "source_association": 0.0012824880989063029,
+        "source_signed_association": 0.0012824880989063029,
+        "synthetic_association": 0.07102563223564763,
+        "synthetic_signed_association": -0.07102563223564763
+      }
+    },
+    "schema": {
+      "actual_row_count": 900,
+      "logical_types_compatible": true,
+      "physical_dtypes": {
+        "completion_date": {
+          "source": "datetime64[s]",
+          "synthetic": "datetime64[ns]"
+        },
+        "facility": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "independent_score": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "monthly_spend": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "segment": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "state": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "total_value": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "unit_price": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "units": {
+          "source": "int64",
+          "synthetic": "int64"
+        }
+      },
+      "requested_row_count": 900,
+      "row_count_valid": true,
+      "same_column_names_and_order": true
+    },
+    "unscorable_column_metrics": [
+      {
+        "column": "total_value",
+        "reason": "metric absent or score unavailable",
+        "target": 0.9
+      }
+    ],
+    "unscorable_pair_metrics": [
+      {
+        "pair": "monthly_spend|total_value",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      },
+      {
+        "pair": "total_value|completion_date",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      },
+      {
+        "pair": "total_value|independent_score",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      },
+      {
+        "pair": "unit_price|total_value",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      }
+    ]
+  },
+  "raw_date_metric_corrected_ns_normalization": {
+    "completion_date": 0.9163270963270963
+  },
+  "raw_date_metric_original_pre_fix": {
+    "completion_date": 0.0
+  },
+  "requested_rows": 900,
+  "runtime": {
+    "end_to_end_wall_seconds": 0.7073104999726638,
+    "fit_seconds": 0.27895841700956225,
+    "memory_limitations": "Process RSS is a cumulative high-water mark, not isolated per run; per-run peak memory is not measurable without adding intrusive instrumentation.",
+    "mocked_narrative_seconds": 0.0,
+    "preprocessing_postprocessing_evaluation_seconds": 0.398569833021611,
+    "process_peak_rss_bytes_cumulative": 417251328,
+    "sampling_seconds": 0.024870250024832785,
+    "structured_generation_seconds": 0.702398500056006
+  },
+  "seed": 42,
+  "source_rows": 600,
+  "source_unchanged": true,
+  "training_columns": [
+    "segment",
+    "facility",
+    "monthly_spend",
+    "units",
+    "unit_price",
+    "state",
+    "completion_date",
+    "__datasynth_missing_0000",
+    "independent_score"
+  ],
+  "training_configuration": {
+    "configured_training_budget": "existing F5.2 defaults",
+    "enforce_min_max_values": true,
+    "enforce_rounding": true
+  },
+  "validation_results": {
+    "all_columns_accounted_for": true,
+    "approved_constraints_preserved": true,
+    "conditional_missingness_mask_integrity": true,
+    "direct_identifier_values_not_copied": true,
+    "generated_record_ids_unique": true,
+    "known_sensitive_values_absent": true,
+    "logical_dtypes_preserved": true,
+    "narrative_generation_complete": true,
+    "narrative_similarity_checks_completed": true,
+    "requested_row_count_met": true,
+    "residual_sensitive_patterns_absent": true,
+    "schema_names_order_preserved": true,
+    "source_business_record_matches_reported": true,
+    "source_unchanged": true,
+    "text_consistency_verified": true,
+    "text_missingness_pattern_preserved_in_rate": true,
+    "training_excludes_direct_identifiers_and_free_text": true
+  }
+}

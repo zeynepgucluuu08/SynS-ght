@@ -1,0 +1,22 @@
+{
+  "project_version": "0.1.0",
+  "python_constraint": ">=3.11,<3.12",
+  "configured_model": "Qwen/Qwen3.8-27B",
+  "semantic_text_batch_size": 10,
+  "semantic_text_batch_concurrency": 1,
+  "discovery_request_timeout_seconds": 180,
+  "gateway_fallback": "disabled (fallback_models=[])",
+  "local_only_server_restrictions": "not independently verified during snapshot; existing client attestation gate retained",
+  "credentials_included": false,
+  "gateway_url_included": false,
+  "environment_keys": ["KSGW_BASE_URL", "KSGW_API_KEY", "KSGW_LOCAL_MODEL", "KSGW_LOCAL_ONLY_RESTRICTIONS_VERIFIED"],
+  "streamlit": {
+    "address": "127.0.0.1",
+    "max_upload_size_mib": 10,
+    "headless": true,
+    "cors": true,
+    "xsrf_protection": true,
+    "usage_statistics": false,
+    "show_error_details": "none"
+  }
+}

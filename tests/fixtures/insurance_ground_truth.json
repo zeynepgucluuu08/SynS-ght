@@ -1,0 +1,12 @@
+{
+  "dataset": "fictional_insurance_claims",
+  "rows": 12,
+  "columns": ["client_ref", "policy_ref", "insured_name", "contact_email", "phone_number", "mailing_address", "city", "claim_type", "claim_amount", "amount_floor", "claim_note"],
+  "identity_links": [
+    {"rows": [0, 3, 6, 9], "same_person": true},
+    {"rows": [0, 2], "same_name_different_person": true}
+  ],
+  "preserved_fields": ["claim_type", "claim_amount", "amount_floor"],
+  "approved_constraint": {"type": "numeric_comparison", "columns": ["claim_amount", "amount_floor"], "operator": ">="},
+  "text_requirements": ["Turkish and English narrative language", "multiple sensitive entities per cell", "Unicode names and location values", "ambiguous caller note requires review"]
+}

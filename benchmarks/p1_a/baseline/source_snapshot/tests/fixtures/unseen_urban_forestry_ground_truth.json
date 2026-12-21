@@ -1,0 +1,15 @@
+{
+  "domain": "fictional urban forestry maintenance operations",
+  "generator_seed_for_benchmark": 1709,
+  "row_count": 600,
+  "independently_defined_relationships": {
+    "nonlinear": "labor_hours increases nonlinearly with canopy_area_m2 and decreases with crew_size",
+    "conditional_date_presence": "completion_date is present exactly for status=completed and is no earlier than start_date",
+    "conditional_missingness": "permit_reference is missing iff requires_permit is false",
+    "joint_missingness": "soil_ph and canopy_condition share a latent field-observation missingness process",
+    "functional_dependency": "service_depot is determined by district",
+    "rare_categories": ["district=heritage_reserve", "tree_species=ginkgo"],
+    "independent_variable": "weather_index is generated independently of the operational variables"
+  },
+  "evaluation_policy": "No fixture-specific repair or tuning; all candidates use the same profile, approved constraints, and generic F5.2 processing."
+}

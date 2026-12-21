@@ -1,0 +1,4764 @@
+{
+  "backend": "tvae",
+  "case": "orders",
+  "completion_status": "complete",
+  "date_metric_corrected_ns_normalization": {
+    "dispatched_on": 0.7260869565217392,
+    "placed_on": 0.840625
+  },
+  "date_metric_original_pre_fix": {
+    "dispatched_on": 0.7260869565217392,
+    "placed_on": 0.840625
+  },
+  "excluded_columns": {
+    "buyer_contact": "direct_identifier",
+    "constant_flag": "constant",
+    "contact_note": "free_text",
+    "empty_field": "all_null",
+    "line_value": "derived",
+    "order_ref": "direct_identifier"
+  },
+  "export_authorized": false,
+  "failure_code": null,
+  "failure_detail_persisted": false,
+  "final_postprocessed": {
+    "approved_constraint_violations": {
+      "288296c1bff0bb4757b7": 0,
+      "bd06e700830a5163f505": 0,
+      "c31c723a5140dd3e87c0": 0,
+      "deb64fde77dab3e8a30b": 0
+    },
+    "column_pair_trends": {
+      "area|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.3968750000000001,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|fulfillment_node": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "fulfillment_node"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|item_family": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "item_family"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.37812499999999993,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.42500000000000004,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|state": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.43437500000000007,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|units": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.22499999999999987,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "dispatched_on|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "dispatched_on",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6375,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "dispatched_on|state": {
+        "calculation_error": null,
+        "columns": [
+          "dispatched_on",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8250000000000001,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.40000000000000013,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.3968750000000001,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|item_family": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "item_family"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.37812499999999993,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.42499999999999993,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|state": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.43437499999999996,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|units": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2250000000000001,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.615625,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6937500000000001,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.459375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.684375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|state": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.875,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "unit_cost"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.925,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|units": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2718750000000001,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "line_value|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "line_value",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.43125,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "line_value|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "line_value",
+          "dispatched_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9946814864441587,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": 0.1987163777044585,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": 0.18807935059277575,
+        "target": 0.85
+      },
+      "line_value|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "line_value",
+          "placed_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9918136872024925,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": 0.13527120374975657,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": 0.11889857815474168,
+        "target": 0.85
+      },
+      "line_value|state": {
+        "calculation_error": null,
+        "columns": [
+          "line_value",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.5250000000000001,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "placed_on|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "placed_on",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.56875,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "placed_on|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "placed_on",
+          "dispatched_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.938135499148224,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": 0.9997221786962682,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": 0.8759931769927163,
+        "target": 0.85
+      },
+      "placed_on|state": {
+        "calculation_error": null,
+        "columns": [
+          "placed_on",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "state|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "state",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.66875,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_cost|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.60625,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_cost|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "dispatched_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9925628455973177,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": 0.29445073484244566,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": 0.27957642603708105,
+        "target": 0.85
+      },
+      "unit_cost|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "line_value"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8700120190623095,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": 0.6796132418749161,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": 0.9395892037502971,
+        "target": 0.85
+      },
+      "unit_cost|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "placed_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9959947993867518,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": 0.2047377797735808,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": 0.1967273785470844,
+        "target": 0.85
+      },
+      "unit_cost|state": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "state"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.871875,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.26875000000000004,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2500000000000001,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 230,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.25625,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.24687499999999984,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|state": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.31562500000000004,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.271875,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      }
+    },
+    "column_shapes": {
+      "area": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.4375,
+        "target": 0.9
+      },
+      "campaign_code": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.5565217391304348,
+        "target": 0.9
+      },
+      "dispatched_on": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.7260869565217392,
+        "target": 0.9
+      },
+      "fulfillment_node": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.4375,
+        "target": 0.9
+      },
+      "item_family": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.928125,
+        "target": 0.9
+      },
+      "line_value": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.596875,
+        "target": 0.9
+      },
+      "placed_on": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.840625,
+        "target": 0.9
+      },
+      "state": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 1.0,
+        "target": 0.9
+      },
+      "unit_cost": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.921875,
+        "target": 0.9
+      },
+      "units": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.31562500000000004,
+        "target": 0.9
+      }
+    },
+    "conditional_missingness": {
+      "campaign_code_missing|area": {
+        "association_similarity": 0.9607727980380896,
+        "max_supported_probability_difference": 0.03033268101761255,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 34,
+          "group_003": 56,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.2972972972972973,
+          "group_002": 0.29411764705882354,
+          "group_003": 0.32142857142857145,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 5,
+          "group_002": 13,
+          "group_003": 292,
+          "group_004": 10
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": null,
+          "group_003": 0.2910958904109589,
+          "group_004": null
+        },
+        "synthetic_strength": 0.039227201961910395,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_002": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|contact_note": {
+        "association_similarity": 0.9729662602344413,
+        "max_supported_probability_difference": null,
+        "source_group_support": {
+          "group_007": 153
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_007": 0.28104575163398693
+        },
+        "source_strength": 0.012193462196351711,
+        "supported_groups": [
+          "group_007"
+        ],
+        "synthetic_group_support": {
+          "group_007": 0
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_007": null
+        },
+        "synthetic_strength": 0.039227201961910395,
+        "unsupported_groups": {
+          "group_007": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {
+          "group_001": 1,
+          "group_002": 1,
+          "group_003": 1,
+          "group_004": 1,
+          "group_005": 1,
+          "group_006": 1,
+          "group_008": 1
+        }
+      },
+      "campaign_code_missing|fulfillment_node": {
+        "association_similarity": 0.9607727980380896,
+        "max_supported_probability_difference": 0.03033268101761255,
+        "source_group_support": {
+          "group_001": 34,
+          "group_002": 56,
+          "group_003": 37,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.29411764705882354,
+          "group_002": 0.32142857142857145,
+          "group_003": 0.2972972972972973,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 13,
+          "group_002": 292,
+          "group_003": 5,
+          "group_004": 10
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": 0.2910958904109589,
+          "group_003": null,
+          "group_004": null
+        },
+        "synthetic_strength": 0.039227201961910395,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_003": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|item_family": {
+        "association_similarity": 0.8384584352664364,
+        "max_supported_probability_difference": 0.17654808959156784,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 44,
+          "group_003": 46,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.35135135135135137,
+          "group_002": 0.18181818181818182,
+          "group_003": 0.2391304347826087,
+          "group_004": 0.3939393939393939
+        },
+        "source_strength": 0.12562789168424887,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 73,
+          "group_002": 86,
+          "group_003": 115,
+          "group_004": 46
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": 0.5068493150684932,
+          "group_002": 0.12790697674418605,
+          "group_003": 0.2782608695652174,
+          "group_004": 0.21739130434782608
+        },
+        "synthetic_strength": 0.28716945641781255,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|state": {
+        "association_similarity": 0.9689833435857168,
+        "max_supported_probability_difference": 0.022222222222222254,
+        "source_group_support": {
+          "group_001": 45,
+          "group_002": 115
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 1.0,
+          "group_002": 0.0
+        },
+        "source_strength": 1.0,
+        "supported_groups": [
+          "group_001",
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_001": 90,
+          "group_002": 230
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": 0.9777777777777777,
+          "group_002": 0.008695652173913044
+        },
+        "synthetic_strength": 0.9689833435857168,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|units": {
+        "association_similarity": 0.9683037154325644,
+        "max_supported_probability_difference": 0.10368956743002544,
+        "source_group_support": {
+          "group_002": 24
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_002": 0.4166666666666667
+        },
+        "source_strength": 0.12195075301767623,
+        "supported_groups": [
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_002": 262
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_002": 0.31297709923664124
+        },
+        "synthetic_strength": 0.09025446845024068,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {
+          "group_001": 13,
+          "group_003": 11,
+          "group_004": 19,
+          "group_005": 17,
+          "group_006": 15,
+          "group_007": 18,
+          "group_008": 15,
+          "group_009": 13,
+          "group_010": 15
+        }
+      },
+      "dispatched_on_missing|area": {
+        "association_similarity": 0.9607727980380896,
+        "max_supported_probability_difference": 0.03033268101761255,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 34,
+          "group_003": 56,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.2972972972972973,
+          "group_002": 0.29411764705882354,
+          "group_003": 0.32142857142857145,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 5,
+          "group_002": 13,
+          "group_003": 292,
+          "group_004": 10
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": null,
+          "group_003": 0.2910958904109589,
+          "group_004": null
+        },
+        "synthetic_strength": 0.039227201961910395,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_002": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|campaign_code": {
+        "association_similarity": 0.9968003435803511,
+        "max_supported_probability_difference": 0.0,
+        "source_group_support": {
+          "group_001": 41,
+          "group_002": 43,
+          "group_003": 31
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0
+        },
+        "source_strength": 0.99365072945774,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 35,
+          "group_002": 188,
+          "group_003": 7
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": null
+        },
+        "synthetic_strength": 0.996850385877389,
+        "unsupported_groups": {
+          "group_003": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|contact_note": {
+        "association_similarity": 0.9729662602344413,
+        "max_supported_probability_difference": null,
+        "source_group_support": {
+          "group_007": 153
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_007": 0.28104575163398693
+        },
+        "source_strength": 0.012193462196351711,
+        "supported_groups": [
+          "group_007"
+        ],
+        "synthetic_group_support": {
+          "group_007": 0
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_007": null
+        },
+        "synthetic_strength": 0.039227201961910395,
+        "unsupported_groups": {
+          "group_007": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {
+          "group_001": 1,
+          "group_002": 1,
+          "group_003": 1,
+          "group_004": 1,
+          "group_005": 1,
+          "group_006": 1,
+          "group_008": 1
+        }
+      },
+      "dispatched_on_missing|fulfillment_node": {
+        "association_similarity": 0.9607727980380896,
+        "max_supported_probability_difference": 0.03033268101761255,
+        "source_group_support": {
+          "group_001": 34,
+          "group_002": 56,
+          "group_003": 37,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.29411764705882354,
+          "group_002": 0.32142857142857145,
+          "group_003": 0.2972972972972973,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 13,
+          "group_002": 292,
+          "group_003": 5,
+          "group_004": 10
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": 0.2910958904109589,
+          "group_003": null,
+          "group_004": null
+        },
+        "synthetic_strength": 0.039227201961910395,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_003": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|item_family": {
+        "association_similarity": 0.8384584352664364,
+        "max_supported_probability_difference": 0.17654808959156784,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 44,
+          "group_003": 46,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.35135135135135137,
+          "group_002": 0.18181818181818182,
+          "group_003": 0.2391304347826087,
+          "group_004": 0.3939393939393939
+        },
+        "source_strength": 0.12562789168424887,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 73,
+          "group_002": 86,
+          "group_003": 115,
+          "group_004": 46
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": 0.5068493150684932,
+          "group_002": 0.12790697674418605,
+          "group_003": 0.2782608695652174,
+          "group_004": 0.21739130434782608
+        },
+        "synthetic_strength": 0.28716945641781255,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|state": {
+        "association_similarity": 0.9689833435857168,
+        "max_supported_probability_difference": 0.022222222222222254,
+        "source_group_support": {
+          "group_001": 45,
+          "group_002": 115
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 1.0,
+          "group_002": 0.0
+        },
+        "source_strength": 1.0,
+        "supported_groups": [
+          "group_001",
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_001": 90,
+          "group_002": 230
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_001": 0.9777777777777777,
+          "group_002": 0.008695652173913044
+        },
+        "synthetic_strength": 0.9689833435857168,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|units": {
+        "association_similarity": 0.9683037154325644,
+        "max_supported_probability_difference": 0.10368956743002544,
+        "source_group_support": {
+          "group_002": 24
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_002": 0.4166666666666667
+        },
+        "source_strength": 0.12195075301767623,
+        "supported_groups": [
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_002": 262
+        },
+        "synthetic_missing_rate": 0.28125,
+        "synthetic_probabilities": {
+          "group_002": 0.31297709923664124
+        },
+        "synthetic_strength": 0.09025446845024068,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {
+          "group_001": 13,
+          "group_003": 11,
+          "group_004": 19,
+          "group_005": 17,
+          "group_006": 15,
+          "group_007": 18,
+          "group_008": 15,
+          "group_009": 13,
+          "group_010": 15
+        }
+      }
+    },
+    "joint_missingness_patterns": {
+      "area|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "area|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "campaign_code|buyer_contact": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "campaign_code|constant_flag": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "campaign_code|contact_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "campaign_code|empty_field": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          1.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.71875,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.71875,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "total_variation_distance": 0.0
+      },
+      "dispatched_on|buyer_contact": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "dispatched_on|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.28125
+        ],
+        "source_missingness_association": 1.0,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "total_variation_distance": 0.0
+      },
+      "dispatched_on|constant_flag": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "dispatched_on|contact_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "dispatched_on|empty_field": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          1.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.71875,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.71875,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "total_variation_distance": 0.0
+      },
+      "dispatched_on|state": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "fulfillment_node|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "fulfillment_node|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "item_family|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "item_family|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "line_value|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "line_value|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "order_ref|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "order_ref|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "placed_on|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "placed_on|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "state|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "unit_cost|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "unit_cost|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "units|campaign_code": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "units|dispatched_on": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      }
+    },
+    "low_support_pair_metrics": [],
+    "non_null_date_distributions": {},
+    "priority_profile_associations": {
+      "area|campaign_code": {
+        "absolute_difference": 0.0,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.0
+      },
+      "area|contact_note": {
+        "absolute_difference": 0.9003681757121276,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09963182428787239,
+        "source_association": 0.09963182428787239,
+        "synthetic_association": 1.0
+      },
+      "area|fulfillment_node": {
+        "absolute_difference": 0.0,
+        "importance": "critical",
+        "profile_strength": 1.0,
+        "source_association": 1.0,
+        "synthetic_association": 1.0
+      },
+      "area|item_family": {
+        "absolute_difference": 0.17503987853207958,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.17503987853207958
+      },
+      "area|line_value": {
+        "absolute_difference": 0.023067426671774,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.21775334770352672,
+        "source_association": 0.21775334770352672,
+        "synthetic_association": 0.24082077437530072
+      },
+      "area|state": {
+        "absolute_difference": 0.039227201961910395,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.039227201961910395
+      },
+      "area|unit_cost": {
+        "absolute_difference": 0.08282579848191621,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1635935346572405,
+        "source_association": 0.1635935346572405,
+        "synthetic_association": 0.2464193331391567
+      },
+      "area|units": {
+        "absolute_difference": 0.0715203818166278,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.17465763119440628,
+        "source_association": 0.17465763119440628,
+        "synthetic_association": 0.10313724937777848
+      },
+      "campaign_code|contact_note": {
+        "absolute_difference": 0.04933219227547643,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.06252509279967154,
+        "source_association": 0.04933219227547643,
+        "synthetic_association": 0.0
+      },
+      "fulfillment_node|campaign_code": {
+        "absolute_difference": 0.0,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.0
+      },
+      "fulfillment_node|contact_note": {
+        "absolute_difference": 0.9003681757121276,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09963182428787239,
+        "source_association": 0.09963182428787239,
+        "synthetic_association": 1.0
+      },
+      "fulfillment_node|item_family": {
+        "absolute_difference": 0.17503987853207958,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.17503987853207958
+      },
+      "fulfillment_node|line_value": {
+        "absolute_difference": 0.023067426671774,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.21775334770352672,
+        "source_association": 0.21775334770352672,
+        "synthetic_association": 0.24082077437530072
+      },
+      "fulfillment_node|state": {
+        "absolute_difference": 0.039227201961910395,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.039227201961910395
+      },
+      "fulfillment_node|unit_cost": {
+        "absolute_difference": 0.08282579848191621,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1635935346572405,
+        "source_association": 0.1635935346572405,
+        "synthetic_association": 0.2464193331391567
+      },
+      "fulfillment_node|units": {
+        "absolute_difference": 0.0715203818166278,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.17465763119440628,
+        "source_association": 0.17465763119440628,
+        "synthetic_association": 0.10313724937777848
+      },
+      "item_family|campaign_code": {
+        "absolute_difference": 0.07402041255030958,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1705134439980659,
+        "source_association": 0.14276577142884314,
+        "synthetic_association": 0.21678618397915272
+      },
+      "item_family|contact_note": {
+        "absolute_difference": 0.17503987853207958,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.17503987853207958
+      },
+      "item_family|line_value": {
+        "absolute_difference": 0.25979085162233473,
+        "importance": "critical",
+        "profile_strength": 0.6787011695510152,
+        "source_association": 0.6787011695510152,
+        "synthetic_association": 0.93849202117335
+      },
+      "item_family|state": {
+        "absolute_difference": 0.19448743496872595,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.12562789168424887,
+        "source_association": 0.12562789168424887,
+        "synthetic_association": 0.3201153266529748
+      },
+      "item_family|unit_cost": {
+        "absolute_difference": 0.00011592338284827086,
+        "importance": "critical",
+        "profile_strength": 0.9980725010301152,
+        "source_association": 0.9980725010301152,
+        "synthetic_association": 0.997956577647267
+      },
+      "item_family|units": {
+        "absolute_difference": 0.2818941138697284,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1119754161422947,
+        "source_association": 0.1119754161422947,
+        "synthetic_association": 0.3938695300120231
+      },
+      "line_value|campaign_code": {
+        "absolute_difference": 0.10012103015196533,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09806363311698224,
+        "source_association": 0.1995309723513553,
+        "synthetic_association": 0.29965200250332064
+      },
+      "line_value|contact_note": {
+        "absolute_difference": 0.0284271976748538,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.21239357670044692,
+        "source_association": 0.21239357670044692,
+        "synthetic_association": 0.24082077437530072
+      },
+      "line_value|state": {
+        "absolute_difference": 0.1348540397588308,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.18569988818432506,
+        "source_association": 0.18569988818432506,
+        "synthetic_association": 0.05084584842549426
+      },
+      "state|contact_note": {
+        "absolute_difference": 0.027033739765558683,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.012193462196351711,
+        "source_association": 0.012193462196351711,
+        "synthetic_association": 0.039227201961910395
+      },
+      "unit_cost|campaign_code": {
+        "absolute_difference": 0.016247715342589675,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.12569305838082623,
+        "source_association": 0.16644485315516389,
+        "synthetic_association": 0.18269256849775356
+      },
+      "unit_cost|contact_note": {
+        "absolute_difference": 0.08392331309530285,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.16249602004385386,
+        "source_association": 0.16249602004385386,
+        "synthetic_association": 0.2464193331391567
+      },
+      "unit_cost|line_value": {
+        "absolute_difference": 0.287413052226521,
+        "importance": "critical",
+        "profile_strength": 0.647072050799812,
+        "source_association": 0.647072050799812,
+        "source_signed_association": 0.647072050799812,
+        "synthetic_association": 0.934485103026333,
+        "synthetic_signed_association": 0.934485103026333
+      },
+      "unit_cost|state": {
+        "absolute_difference": 0.12122380719616636,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.13011807971341502,
+        "source_association": 0.13011807971341502,
+        "synthetic_association": 0.008894272517248657
+      },
+      "units|campaign_code": {
+        "absolute_difference": 0.43815572048851203,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09670174176075604,
+        "source_association": 0.13413422529792077,
+        "synthetic_association": 0.5722899457864328
+      },
+      "units|contact_note": {
+        "absolute_difference": 0.09918087550601128,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.20231812488378975,
+        "source_association": 0.20231812488378975,
+        "synthetic_association": 0.10313724937777848
+      },
+      "units|line_value": {
+        "absolute_difference": 0.13062887596606254,
+        "importance": "critical",
+        "profile_strength": 0.685446488449531,
+        "source_association": 0.685446488449531,
+        "source_signed_association": 0.685446488449531,
+        "synthetic_association": 0.5548176124834685,
+        "synthetic_signed_association": 0.5548176124834685
+      },
+      "units|state": {
+        "absolute_difference": 0.037799323684683056,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.10725928926406389,
+        "source_association": 0.10725928926406389,
+        "synthetic_association": 0.14505861294874695
+      },
+      "units|unit_cost": {
+        "absolute_difference": 0.2728511453849169,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.01930753768707343,
+        "source_association": 0.01930753768707343,
+        "source_signed_association": -0.01930753768707343,
+        "synthetic_association": 0.29215868307199033,
+        "synthetic_signed_association": 0.29215868307199033
+      }
+    },
+    "rare_category_behavior": {
+      "categorical_columns_evaluated": 7,
+      "category_labels_persisted": false,
+      "source_rare_category_count_support_le_10": 0,
+      "synthetic_rows_containing_at_least_one_source_rare_category": 0,
+      "synthetic_rows_with_unseen_category": 0
+    },
+    "schema": {
+      "actual_row_count": 320,
+      "logical_types_compatible": true,
+      "physical_dtypes": {
+        "area": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "buyer_contact": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "campaign_code": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "constant_flag": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "contact_note": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "dispatched_on": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "empty_field": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "fulfillment_node": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "item_family": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "line_value": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "order_ref": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "placed_on": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "state": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "unit_cost": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "units": {
+          "source": "int64",
+          "synthetic": "int64"
+        }
+      },
+      "requested_row_count": 320,
+      "row_count_valid": true,
+      "same_column_names_and_order": true
+    },
+    "unscorable_column_metrics": [],
+    "unscorable_pair_metrics": []
+  },
+  "metadata_compatibility": {
+    "metadata_error_reported": [],
+    "sdv_version": "2.2.0",
+    "shared_approved_metadata_builder": true
+  },
+  "privacy_run": false,
+  "raw_backend_before_repairs": {
+    "approved_constraint_violations": {
+      "288296c1bff0bb4757b7": 320,
+      "bd06e700830a5163f505": 0,
+      "c31c723a5140dd3e87c0": 130,
+      "deb64fde77dab3e8a30b": 320
+    },
+    "column_pair_trends": {
+      "area|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.396875,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|fulfillment_node": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "fulfillment_node"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.384375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|item_family": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "item_family"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.006249999999999978,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.42500000000000004,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|state": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2437499999999998,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "area|units": {
+        "calculation_error": null,
+        "columns": [
+          "area",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.22499999999999987,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "dispatched_on|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "dispatched_on",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4624999999999999,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 274,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "dispatched_on|state": {
+        "calculation_error": null,
+        "columns": [
+          "dispatched_on",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6875,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.37812500000000004,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.38750000000000007,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|item_family": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "item_family"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.41874999999999996,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.006249999999999978,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4156249999999999,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|state": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.41874999999999996,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.23749999999999982,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "fulfillment_node|units": {
+        "calculation_error": null,
+        "columns": [
+          "fulfillment_node",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.20625000000000004,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.540625,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.584375,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.006249999999999978,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.684375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|state": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.840625,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.22499999999999998,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "item_family|units": {
+        "calculation_error": null,
+        "columns": [
+          "item_family",
+          "units"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2718750000000001,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "line_value|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "line_value",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.006250000000000089,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "line_value|dispatched_on": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "line_value",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "line_value|placed_on": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "line_value",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "line_value|state": {
+        "calculation_error": null,
+        "columns": [
+          "line_value",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.006249999999999978,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "placed_on|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "placed_on",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.475,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "placed_on|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "placed_on",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8082520040084343,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": 0.9997221786962682,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": 0.6162261867131369,
+        "target": 0.85
+      },
+      "placed_on|state": {
+        "calculation_error": null,
+        "columns": [
+          "placed_on",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.684375,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "state|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "state",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.55,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_cost|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.27812499999999984,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_cost|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "dispatched_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8935304626526311,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": 0.29445073484244566,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": 0.08151166014770786,
+        "target": 0.85
+      },
+      "unit_cost|line_value": {
+        "calculation_error": "ValueError: `x` and `y` must have length at least 2.",
+        "columns": [
+          "unit_cost",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "CorrelationSimilarity",
+        "score": null,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "unit_cost|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "placed_on"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9540156183954026,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": 0.2047377797735808,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": 0.11276901656438601,
+        "target": 0.85
+      },
+      "unit_cost|state": {
+        "calculation_error": null,
+        "columns": [
+          "unit_cost",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.44062499999999993,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|campaign_code": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "campaign_code"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2562500000000001,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|dispatched_on": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "dispatched_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.2437499999999999,
+        "source_association": null,
+        "source_sample_size": 115,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 275,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|line_value": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "line_value"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.006249999999999978,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 0,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|placed_on": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "placed_on"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.24687499999999984,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|state": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "state"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.303125,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "units|unit_cost": {
+        "calculation_error": null,
+        "columns": [
+          "units",
+          "unit_cost"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.1656249999999998,
+        "source_association": null,
+        "source_sample_size": 160,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 320,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      }
+    },
+    "column_shapes": {
+      "area": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.4375,
+        "target": 0.9
+      },
+      "campaign_code": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.5448221343873518,
+        "target": 0.9
+      },
+      "dispatched_on": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.7965217391304348,
+        "target": 0.9
+      },
+      "fulfillment_node": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.41874999999999996,
+        "target": 0.9
+      },
+      "item_family": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 0.928125,
+        "target": 0.9
+      },
+      "line_value": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": null,
+        "target": 0.9
+      },
+      "placed_on": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.840625,
+        "target": 0.9
+      },
+      "state": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.85625,
+        "target": 0.9
+      },
+      "unit_cost": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.4375,
+        "target": 0.9
+      },
+      "units": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.31562500000000004,
+        "target": 0.9
+      }
+    },
+    "conditional_missingness": {
+      "campaign_code_missing|area": {
+        "association_similarity": 0.8931194528197237,
+        "max_supported_probability_difference": 0.1741682974559687,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 34,
+          "group_003": 56,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.2972972972972973,
+          "group_002": 0.29411764705882354,
+          "group_003": 0.32142857142857145,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 5,
+          "group_002": 13,
+          "group_003": 292,
+          "group_004": 10
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": null,
+          "group_003": 0.14726027397260275,
+          "group_004": null
+        },
+        "synthetic_strength": 0.1068805471802763,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_002": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|contact_note": {
+        "association_similarity": null,
+        "max_supported_probability_difference": null,
+        "source_group_support": {
+          "group_007": 153
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_007": 0.28104575163398693
+        },
+        "source_strength": 0.012193462196351711,
+        "supported_groups": [
+          "group_007"
+        ],
+        "synthetic_group_support": {
+          "group_007": 0
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_007": null
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {
+          "group_007": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {
+          "group_001": 1,
+          "group_002": 1,
+          "group_003": 1,
+          "group_004": 1,
+          "group_005": 1,
+          "group_006": 1,
+          "group_008": 1
+        }
+      },
+      "campaign_code_missing|fulfillment_node": {
+        "association_similarity": 0.962285449615575,
+        "max_supported_probability_difference": 0.17377756471716205,
+        "source_group_support": {
+          "group_001": 34,
+          "group_002": 56,
+          "group_003": 37,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.29411764705882354,
+          "group_002": 0.32142857142857145,
+          "group_003": 0.2972972972972973,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 10,
+          "group_002": 298,
+          "group_003": 4,
+          "group_004": 8
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": 0.1476510067114094,
+          "group_003": null,
+          "group_004": null
+        },
+        "synthetic_strength": 0.03771455038442494,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_003": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|item_family": {
+        "association_similarity": 0.7264242479768134,
+        "max_supported_probability_difference": 0.22002635046113306,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 44,
+          "group_003": 46,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.35135135135135137,
+          "group_002": 0.18181818181818182,
+          "group_003": 0.2391304347826087,
+          "group_004": 0.3939393939393939
+        },
+        "source_strength": 0.12562789168424887,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 73,
+          "group_002": 86,
+          "group_003": 115,
+          "group_004": 46
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": 0.3835616438356164,
+          "group_002": 0.0,
+          "group_003": 0.0782608695652174,
+          "group_004": 0.17391304347826086
+        },
+        "synthetic_strength": 0.3992036437074355,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|state": {
+        "association_similarity": 0.9608047550585951,
+        "max_supported_probability_difference": 0.022727272727272707,
+        "source_group_support": {
+          "group_001": 45,
+          "group_002": 115
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 1.0,
+          "group_002": 0.0
+        },
+        "source_strength": 1.0,
+        "supported_groups": [
+          "group_001",
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_001": 44,
+          "group_002": 276
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": 0.9772727272727273,
+          "group_002": 0.007246376811594203
+        },
+        "synthetic_strength": 0.9608047550585951,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "campaign_code_missing|units": {
+        "association_similarity": 0.978369807131711,
+        "max_supported_probability_difference": 0.24491094147582698,
+        "source_group_support": {
+          "group_002": 24
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_002": 0.4166666666666667
+        },
+        "source_strength": 0.12195075301767623,
+        "supported_groups": [
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_002": 262
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_002": 0.1717557251908397
+        },
+        "synthetic_strength": 0.14358094588596523,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {
+          "group_001": 13,
+          "group_003": 11,
+          "group_004": 19,
+          "group_005": 17,
+          "group_006": 15,
+          "group_007": 18,
+          "group_008": 15,
+          "group_009": 13,
+          "group_010": 15
+        }
+      },
+      "dispatched_on_missing|area": {
+        "association_similarity": 0.9400985847677603,
+        "max_supported_probability_difference": 0.17074363992172215,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 34,
+          "group_003": 56,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.2972972972972973,
+          "group_002": 0.29411764705882354,
+          "group_003": 0.32142857142857145,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 5,
+          "group_002": 13,
+          "group_003": 292,
+          "group_004": 10
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": null,
+          "group_003": 0.1506849315068493,
+          "group_004": null
+        },
+        "synthetic_strength": 0.05990141523223966,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_002": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|campaign_code": {
+        "association_similarity": 0.9771845301318347,
+        "max_supported_probability_difference": 0.0043859649122807015,
+        "source_group_support": {
+          "group_001": 41,
+          "group_002": 43,
+          "group_003": 31
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0
+        },
+        "source_strength": 0.99365072945774,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 41,
+          "group_002": 228,
+          "group_003": 6
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0043859649122807015,
+          "group_003": null
+        },
+        "synthetic_strength": 0.9708352595895747,
+        "unsupported_groups": {
+          "group_003": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|contact_note": {
+        "association_similarity": null,
+        "max_supported_probability_difference": null,
+        "source_group_support": {
+          "group_007": 153
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_007": 0.28104575163398693
+        },
+        "source_strength": 0.012193462196351711,
+        "supported_groups": [
+          "group_007"
+        ],
+        "synthetic_group_support": {
+          "group_007": 0
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_007": null
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {
+          "group_007": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {
+          "group_001": 1,
+          "group_002": 1,
+          "group_003": 1,
+          "group_004": 1,
+          "group_005": 1,
+          "group_006": 1,
+          "group_008": 1
+        }
+      },
+      "dispatched_on_missing|fulfillment_node": {
+        "association_similarity": 0.9481872239849161,
+        "max_supported_probability_difference": 0.17042186001917548,
+        "source_group_support": {
+          "group_001": 34,
+          "group_002": 56,
+          "group_003": 37,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.29411764705882354,
+          "group_002": 0.32142857142857145,
+          "group_003": 0.2972972972972973,
+          "group_004": 0.18181818181818182
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 10,
+          "group_002": 298,
+          "group_003": 4,
+          "group_004": 8
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": null,
+          "group_002": 0.15100671140939598,
+          "group_003": null,
+          "group_004": null
+        },
+        "synthetic_strength": 0.05181277601508397,
+        "unsupported_groups": {
+          "group_001": "synthetic support below minimum",
+          "group_003": "synthetic support below minimum",
+          "group_004": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|item_family": {
+        "association_similarity": 0.7316854994921722,
+        "max_supported_probability_difference": 0.24176548089591565,
+        "source_group_support": {
+          "group_001": 37,
+          "group_002": 44,
+          "group_003": 46,
+          "group_004": 33
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 0.35135135135135137,
+          "group_002": 0.18181818181818182,
+          "group_003": 0.2391304347826087,
+          "group_004": 0.3939393939393939
+        },
+        "source_strength": 0.12562789168424887,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004"
+        ],
+        "synthetic_group_support": {
+          "group_001": 73,
+          "group_002": 86,
+          "group_003": 115,
+          "group_004": 46
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": 0.3835616438356164,
+          "group_002": 0.0,
+          "group_003": 0.08695652173913043,
+          "group_004": 0.15217391304347827
+        },
+        "synthetic_strength": 0.3939423921920767,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|state": {
+        "association_similarity": 0.9869924432266232,
+        "max_supported_probability_difference": 0.0036231884057971015,
+        "source_group_support": {
+          "group_001": 45,
+          "group_002": 115
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_001": 1.0,
+          "group_002": 0.0
+        },
+        "source_strength": 1.0,
+        "supported_groups": [
+          "group_001",
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_001": 44,
+          "group_002": 276
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": 0.0036231884057971015
+        },
+        "synthetic_strength": 0.9869924432266232,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "dispatched_on_missing|units": {
+        "association_similarity": 0.978369807131711,
+        "max_supported_probability_difference": 0.24491094147582698,
+        "source_group_support": {
+          "group_002": 24
+        },
+        "source_missing_rate": 0.28125,
+        "source_probabilities": {
+          "group_002": 0.4166666666666667
+        },
+        "source_strength": 0.12195075301767623,
+        "supported_groups": [
+          "group_002"
+        ],
+        "synthetic_group_support": {
+          "group_002": 262
+        },
+        "synthetic_missing_rate": 0.140625,
+        "synthetic_probabilities": {
+          "group_002": 0.1717557251908397
+        },
+        "synthetic_strength": 0.14358094588596523,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {
+          "group_001": 13,
+          "group_003": 11,
+          "group_004": 19,
+          "group_005": 17,
+          "group_006": 15,
+          "group_007": 18,
+          "group_008": 15,
+          "group_009": 13,
+          "group_010": 15
+        }
+      }
+    },
+    "joint_missingness_patterns": {
+      "area|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "area|dispatched_on": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "campaign_code|buyer_contact": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.859375,
+          "10": 0.0,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "campaign_code|constant_flag": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.0,
+          "10": 0.140625,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "campaign_code|contact_note": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.859375,
+          "10": 0.0,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "campaign_code|empty_field": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.28125,
+          1.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.71875,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.859375,
+          "10": 0.0,
+          "11": 0.140625
+        },
+        "total_variation_distance": 0.140625
+      },
+      "dispatched_on|buyer_contact": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.859375,
+          "10": 0.0,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "dispatched_on|campaign_code": {
+        "similarity": 0.85625,
+        "source_missing_rates": [
+          0.28125,
+          0.28125
+        ],
+        "source_missingness_association": 1.0,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.85625,
+          "01": 0.003125,
+          "10": 0.003125,
+          "11": 0.1375
+        },
+        "total_variation_distance": 0.14375
+      },
+      "dispatched_on|constant_flag": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.0,
+          "10": 0.140625,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "dispatched_on|contact_note": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.859375,
+          "10": 0.0,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "dispatched_on|empty_field": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.28125,
+          1.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.71875,
+          "10": 0.0,
+          "11": 0.28125
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.859375,
+          "10": 0.0,
+          "11": 0.140625
+        },
+        "total_variation_distance": 0.140625
+      },
+      "dispatched_on|state": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.28125,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.0,
+          "10": 0.28125,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.140625,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.0,
+          "10": 0.140625,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "fulfillment_node|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "fulfillment_node|dispatched_on": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "item_family|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "item_family|dispatched_on": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "line_value|campaign_code": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.859375,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "line_value|dispatched_on": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.859375,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "order_ref|campaign_code": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.859375,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "order_ref|dispatched_on": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.859375,
+          "11": 0.140625
+        },
+        "total_variation_distance": 1.0
+      },
+      "placed_on|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "placed_on|dispatched_on": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "state|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "unit_cost|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "unit_cost|dispatched_on": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "units|campaign_code": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      },
+      "units|dispatched_on": {
+        "similarity": 0.859375,
+        "source_missing_rates": [
+          0.0,
+          0.28125
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.71875,
+          "01": 0.28125,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.140625
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.859375,
+          "01": 0.140625,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.140625
+      }
+    },
+    "low_support_pair_metrics": [
+      {
+        "minimum_support": 20,
+        "pair": "area|line_value",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "fulfillment_node|line_value",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "item_family|line_value",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "units|line_value",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "unit_cost|line_value",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "line_value|placed_on",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "line_value|dispatched_on",
+        "source_comparable_rows": 115,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "line_value|state",
+        "source_comparable_rows": 160,
+        "synthetic_comparable_rows": 0
+      },
+      {
+        "minimum_support": 20,
+        "pair": "line_value|campaign_code",
+        "source_comparable_rows": 115,
+        "synthetic_comparable_rows": 0
+      }
+    ],
+    "non_null_date_distributions": {},
+    "priority_profile_associations": {
+      "area|campaign_code": {
+        "absolute_difference": 0.05303596399622753,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.05303596399622753
+      },
+      "area|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09963182428787239,
+        "source_association": 0.09963182428787239,
+        "synthetic_association": null
+      },
+      "area|fulfillment_node": {
+        "absolute_difference": 0.5430129308192265,
+        "importance": "critical",
+        "profile_strength": 1.0,
+        "source_association": 1.0,
+        "synthetic_association": 0.4569870691807735
+      },
+      "area|item_family": {
+        "absolute_difference": 0.17503987853207958,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.17503987853207958
+      },
+      "area|line_value": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.21775334770352672,
+        "source_association": 0.21775334770352672,
+        "synthetic_association": null
+      },
+      "area|state": {
+        "absolute_difference": 0.05754971254280563,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.05754971254280563
+      },
+      "area|unit_cost": {
+        "absolute_difference": 0.03207361163042238,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1635935346572405,
+        "source_association": 0.1635935346572405,
+        "synthetic_association": 0.13151992302681811
+      },
+      "area|units": {
+        "absolute_difference": 0.0715203818166278,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.17465763119440628,
+        "source_association": 0.17465763119440628,
+        "synthetic_association": 0.10313724937777848
+      },
+      "campaign_code|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.06252509279967154,
+        "source_association": 0.04933219227547643,
+        "synthetic_association": null
+      },
+      "fulfillment_node|campaign_code": {
+        "absolute_difference": 0.0481603265115832,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.0481603265115832
+      },
+      "fulfillment_node|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09963182428787239,
+        "source_association": 0.09963182428787239,
+        "synthetic_association": null
+      },
+      "fulfillment_node|item_family": {
+        "absolute_difference": 0.16483331378520866,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.16483331378520866
+      },
+      "fulfillment_node|line_value": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.21775334770352672,
+        "source_association": 0.21775334770352672,
+        "synthetic_association": null
+      },
+      "fulfillment_node|state": {
+        "absolute_difference": 0.048706582756987395,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.048706582756987395
+      },
+      "fulfillment_node|unit_cost": {
+        "absolute_difference": 0.010330930016940687,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1635935346572405,
+        "source_association": 0.1635935346572405,
+        "synthetic_association": 0.1532626046402998
+      },
+      "fulfillment_node|units": {
+        "absolute_difference": 0.022760045086922753,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.17465763119440628,
+        "source_association": 0.17465763119440628,
+        "synthetic_association": 0.15189758610748352
+      },
+      "item_family|campaign_code": {
+        "absolute_difference": 0.14636733695812718,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1705134439980659,
+        "source_association": 0.14276577142884314,
+        "synthetic_association": 0.2891331083869703
+      },
+      "item_family|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": null
+      },
+      "item_family|line_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.6787011695510152,
+        "source_association": 0.6787011695510152,
+        "synthetic_association": null
+      },
+      "item_family|state": {
+        "absolute_difference": 0.2721201881629483,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.12562789168424887,
+        "source_association": 0.12562789168424887,
+        "synthetic_association": 0.3977480798471972
+      },
+      "item_family|unit_cost": {
+        "absolute_difference": 0.6773218469427554,
+        "importance": "critical",
+        "profile_strength": 0.9980725010301152,
+        "source_association": 0.9980725010301152,
+        "synthetic_association": 0.3207506540873598
+      },
+      "item_family|units": {
+        "absolute_difference": 0.2818941138697284,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.1119754161422947,
+        "source_association": 0.1119754161422947,
+        "synthetic_association": 0.3938695300120231
+      },
+      "line_value|campaign_code": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09806363311698224,
+        "source_association": 0.1995309723513553,
+        "synthetic_association": null
+      },
+      "line_value|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.21239357670044692,
+        "source_association": 0.21239357670044692,
+        "synthetic_association": null
+      },
+      "line_value|state": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.18569988818432506,
+        "source_association": 0.18569988818432506,
+        "synthetic_association": null
+      },
+      "state|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.012193462196351711,
+        "source_association": 0.012193462196351711,
+        "synthetic_association": null
+      },
+      "unit_cost|campaign_code": {
+        "absolute_difference": 0.037119803868308515,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.12569305838082623,
+        "source_association": 0.16644485315516389,
+        "synthetic_association": 0.2035646570234724
+      },
+      "unit_cost|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.16249602004385386,
+        "source_association": 0.16249602004385386,
+        "synthetic_association": null
+      },
+      "unit_cost|line_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.647072050799812,
+        "source_association": 0.647072050799812,
+        "source_signed_association": 0.647072050799812,
+        "synthetic_association": null,
+        "synthetic_signed_association": null
+      },
+      "unit_cost|state": {
+        "absolute_difference": 0.048094221931604425,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.13011807971341502,
+        "source_association": 0.13011807971341502,
+        "synthetic_association": 0.17821230164501944
+      },
+      "units|campaign_code": {
+        "absolute_difference": 0.5136151856549579,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.09670174176075604,
+        "source_association": 0.13413422529792077,
+        "synthetic_association": 0.6477494109528786
+      },
+      "units|contact_note": {
+        "absolute_difference": null,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.20231812488378975,
+        "source_association": 0.20231812488378975,
+        "synthetic_association": null
+      },
+      "units|line_value": {
+        "absolute_difference": null,
+        "importance": "critical",
+        "profile_strength": 0.685446488449531,
+        "source_association": 0.685446488449531,
+        "source_signed_association": 0.685446488449531,
+        "synthetic_association": null,
+        "synthetic_signed_association": null
+      },
+      "units|state": {
+        "absolute_difference": 0.07377234576914132,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.10725928926406389,
+        "source_association": 0.10725928926406389,
+        "synthetic_association": 0.1810316350332052
+      },
+      "units|unit_cost": {
+        "absolute_difference": 0.11741577543408342,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.01930753768707343,
+        "source_association": 0.01930753768707343,
+        "source_signed_association": -0.01930753768707343,
+        "synthetic_association": 0.13672331312115685,
+        "synthetic_signed_association": 0.13672331312115685
+      }
+    },
+    "schema": {
+      "actual_row_count": 320,
+      "logical_types_compatible": true,
+      "physical_dtypes": {
+        "area": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "buyer_contact": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "campaign_code": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "constant_flag": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "contact_note": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "dispatched_on": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "empty_field": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "fulfillment_node": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "item_family": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "line_value": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "order_ref": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "placed_on": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "state": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "unit_cost": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "units": {
+          "source": "int64",
+          "synthetic": "int64"
+        }
+      },
+      "requested_row_count": 320,
+      "row_count_valid": true,
+      "same_column_names_and_order": true
+    },
+    "unscorable_column_metrics": [
+      {
+        "column": "line_value",
+        "reason": "metric absent or score unavailable",
+        "target": 0.9
+      }
+    ],
+    "unscorable_pair_metrics": [
+      {
+        "pair": "line_value|dispatched_on",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      },
+      {
+        "pair": "line_value|placed_on",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      },
+      {
+        "pair": "unit_cost|line_value",
+        "reason": "metric absent or score unavailable",
+        "target": 0.85
+      }
+    ]
+  },
+  "raw_date_metric_corrected_ns_normalization": {
+    "dispatched_on": 0.7965217391304348,
+    "placed_on": 0.840625
+  },
+  "raw_date_metric_original_pre_fix": {
+    "dispatched_on": 0.7965217391304348,
+    "placed_on": 0.840625
+  },
+  "requested_rows": 320,
+  "runtime": {
+    "end_to_end_wall_seconds": 2.6100280839018524,
+    "fit_seconds": 1.7780815829755738,
+    "memory_limitations": "Process RSS is a cumulative high-water mark, not isolated per run; per-run peak memory is not measurable without adding intrusive instrumentation.",
+    "mocked_narrative_seconds": 0.001159704988822341,
+    "preprocessing_postprocessing_evaluation_seconds": 0.7548259621253237,
+    "process_peak_rss_bytes_cumulative": 480116736,
+    "sampling_seconds": 0.014272874919697642,
+    "structured_generation_seconds": 2.547180420020595
+  },
+  "seed": 42,
+  "source_rows": 160,
+  "source_unchanged": true,
+  "training_columns": [
+    "area",
+    "fulfillment_node",
+    "item_family",
+    "units",
+    "unit_cost",
+    "placed_on",
+    "dispatched_on",
+    "__datasynth_missing_0000",
+    "state",
+    "campaign_code",
+    "__datasynth_missing_0001"
+  ],
+  "training_configuration": {
+    "batch_size": 100,
+    "compress_dims": [
+      128,
+      128
+    ],
+    "decompress_dims": [
+      128,
+      128
+    ],
+    "embedding_dim": 64,
+    "enable_gpu": false,
+    "enforce_min_max_values": true,
+    "enforce_rounding": true,
+    "epochs": 100
+  },
+  "validation_results": {
+    "all_columns_accounted_for": true,
+    "approved_constraints_preserved": true,
+    "conditional_missingness_mask_integrity": true,
+    "direct_identifier_values_not_copied": true,
+    "generated_record_ids_unique": true,
+    "known_sensitive_values_absent": true,
+    "logical_dtypes_preserved": true,
+    "narrative_generation_complete": true,
+    "narrative_similarity_checks_completed": true,
+    "requested_row_count_met": true,
+    "residual_sensitive_patterns_absent": true,
+    "schema_names_order_preserved": true,
+    "source_business_record_matches_reported": true,
+    "source_unchanged": true,
+    "text_consistency_verified": true,
+    "text_missingness_pattern_preserved_in_rate": true,
+    "training_excludes_direct_identifiers_and_free_text": true
+  }
+}

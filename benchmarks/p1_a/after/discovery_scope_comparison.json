@@ -1,0 +1,71 @@
+{
+  "benchmark": "P1-A deterministic-first discovery scope comparison",
+  "fixtures": "same fixed fictional fixtures and seed as saved P1-A mock runs",
+  "gateway": "in-process fictional mock only; no live Gateway calls",
+  "live_model_performance": "NOT MEASURED",
+  "server_side_local_only_restrictions": "UNVERIFIED",
+  "comparisons": [
+    {
+      "fixture": "insurance_repetitive_1k",
+      "before_full_review": {
+        "source": "saved P1-A fixed fictional mock run",
+        "total_wall_ms": 280.35562497098,
+        "deterministic_profile_ms": 86.39083395246416,
+        "free_text_stage_ms": 11.561625055037439,
+        "llm_calls": 5,
+        "llm_text_cells": 1000,
+        "coverage": "complete"
+      },
+      "after_summary_first": {
+        "fixture": "insurance_repetitive_1k",
+        "mock_only": true,
+        "total_wall_ms": 228.959041996859,
+        "deterministic_profile_ms": 108.57666691299528,
+        "semantic_request_stage_ms": 2.9449579305946827,
+        "free_text_request_stage_ms": 0.0,
+        "llm_calls": 1,
+        "semantic_calls": 1,
+        "free_text_calls": 0,
+        "retry_count": 0,
+        "split_request_count": 0,
+        "deterministic_text_cells": 7000,
+        "llm_text_cells": 0,
+        "llm_content_scan_status": "not_started",
+        "summary_status": "complete",
+        "total_coverage_status": "partial"
+      },
+      "interpretation": "Call/time reduction includes deferred F5 free-text analysis; it is not an equal-scope throughput gain. Detailed content coverage is not complete until the anonymization review action runs."
+    },
+    {
+      "fixture": "insurance_diverse_1k",
+      "before_full_review": {
+        "source": "saved P1-A fixed fictional mock run",
+        "total_wall_ms": 852.523708017543,
+        "deterministic_profile_ms": 83.55891599785537,
+        "free_text_stage_ms": 286.89708304591477,
+        "llm_calls": 101,
+        "llm_text_cells": 1000,
+        "coverage": "complete"
+      },
+      "after_summary_first": {
+        "fixture": "insurance_diverse_1k",
+        "mock_only": true,
+        "total_wall_ms": 134.98774997424334,
+        "deterministic_profile_ms": 90.36741603631526,
+        "semantic_request_stage_ms": 2.598542021587491,
+        "free_text_request_stage_ms": 0.0,
+        "llm_calls": 1,
+        "semantic_calls": 1,
+        "free_text_calls": 0,
+        "retry_count": 0,
+        "split_request_count": 0,
+        "deterministic_text_cells": 7000,
+        "llm_text_cells": 0,
+        "llm_content_scan_status": "not_started",
+        "summary_status": "complete",
+        "total_coverage_status": "partial"
+      },
+      "interpretation": "Call/time reduction includes deferred F5 free-text analysis; it is not an equal-scope throughput gain. Detailed content coverage is not complete until the anonymization review action runs."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "backend": "gaussian_copula",
+  "direct_identifier_value_matches": 0,
+  "distance_method": "F5.2 normalized mixed Manhattan; numeric/date scaled by training IQR (range then 1 fallback), categorical mismatch=1, missing pairs omitted; threshold 0.01.",
+  "exact_source_business_row_matches": {
+    "holdout_to_training": 0,
+    "synthetic_to_training": 0
+  },
+  "export_authorized": false,
+  "feature_count": 8,
+  "feature_names_persisted": false,
+  "holdout_rows": 200,
+  "holdout_to_training_nearest_distance": {
+    "fraction_le_0_01": 0.0,
+    "mean": 0.16166704441631594,
+    "median": 0.160442974001967,
+    "minimum": 0.0372455341308436,
+    "p05": 0.07302962895537501,
+    "p95": 0.25998102142144935
+  },
+  "limitations": [
+    "These are risk screens, not privacy guarantees or differential privacy."
+  ],
+  "privacy_risk_flag": "RISKS FOUND IN TESTED SCOPE",
+  "rare_categorical_combination_replication": {
+    "flag": true,
+    "singleton_matches": 8
+  },
+  "split_seed": 2026,
+  "status": "complete",
+  "synthetic_rows": 200,
+  "synthetic_to_training_nearest_distance": {
+    "fraction_le_0_01": 0.0,
+    "mean": 0.17919593031528563,
+    "median": 0.17929909879102107,
+    "minimum": 0.05112299083506704,
+    "p05": 0.08088035833023673,
+    "p95": 0.2911410283633954
+  },
+  "training_rows": 800,
+  "unusually_close_synthetic_neighbor_flag": false
+}

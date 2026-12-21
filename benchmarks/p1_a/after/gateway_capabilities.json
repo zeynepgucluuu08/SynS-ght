@@ -1,0 +1,37 @@
+{
+  "configured_model": "Qwen/Qwen3.8-27B",
+  "client_verified": {
+    "synchronous_inference": true,
+    "thread_sharing": "HTTPX Client is documented as shareable across threads",
+    "http_connection_pooling": true,
+    "documented_httpx_pool_defaults": {"max_connections": 100, "max_keepalive_connections": 20},
+    "structured_request_format": "json_object",
+    "local_pydantic_schema_validation": true,
+    "temperature_parameter": true,
+    "max_tokens_parameter": true,
+    "fallback_models": [],
+    "provider_model_route_fallback_response_validation": true,
+    "retry_attempts": "bounded in GatewayClient; production app sets max_attempts=1",
+    "response_usage_tokens": "read when Gateway response supplies usage"
+  },
+  "unsupported_by_current_production_client": {
+    "json_schema_response_format": true,
+    "thinking_or_reasoning_control": true,
+    "streaming_or_first_token_timing": true,
+    "queue_timing": true,
+    "transport_level_cancellation": true
+  },
+  "unknown_without_gateway_operator_documentation_or_authorized_probe": [
+    "actual model context window",
+    "effective output token ceiling",
+    "requests per minute",
+    "tokens per minute",
+    "approved concurrent request capacity",
+    "server-side connection pool and queue behavior",
+    "production support for non-thinking mode",
+    "server-side local-only routing/fallback enforcement"
+  ],
+  "live_probe_performed": false,
+  "cloud_fallback_enabled": false,
+  "local_only_verification_flag_changed": false
+}

@@ -1,0 +1,4689 @@
+{
+  "backend": "tvae",
+  "case": "employee",
+  "completion_status": "complete",
+  "date_metric_corrected_ns_normalization": {
+    "hire_date": 0.79,
+    "termination_date": 0.7625257883878573
+  },
+  "date_metric_original_pre_fix": {
+    "hire_date": 0.79,
+    "termination_date": 0.7625257883878573
+  },
+  "excluded_columns": {
+    "email": "direct_identifier",
+    "employee_id": "direct_identifier",
+    "employee_note": "free_text",
+    "full_name": "direct_identifier",
+    "phone": "direct_identifier"
+  },
+  "export_authorized": false,
+  "failure_code": null,
+  "failure_detail_persisted": false,
+  "final_postprocessed": {
+    "approved_constraint_violations": {
+      "a16648ad20dc9fe3740f": 0
+    },
+    "column_pair_trends": {
+      "age|city": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.626,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "age|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "employment_status"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.8985,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "age|hire_date": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "hire_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8775625001997789,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": -0.3636844918333318,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": -0.6085594914337741,
+        "target": 0.85
+      },
+      "age|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.877907218471836,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": 0.04414586075228554,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": 0.28833142380861376,
+        "target": 0.85
+      },
+      "age|salary": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "salary"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9046478986902028,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": 0.44571548344961914,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": 0.25501128083002467,
+        "target": 0.85
+      },
+      "age|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "termination_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9637694463736914,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": -0.28674165620025904,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": -0.35920276345287605,
+        "target": 0.85
+      },
+      "city|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "city",
+          "performance_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.5800000000000001,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|age": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "age"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7285000000000001,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|city": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6120000000000001,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "employment_status"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8494999999999999,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|hire_date": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "hire_date"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.583,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "performance_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6945000000000001,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|salary": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "salary"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8400000000000001,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "termination_date"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8325,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "employment_status|city": {
+        "calculation_error": null,
+        "columns": [
+          "employment_status",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.669,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "employment_status|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "employment_status",
+          "performance_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.795,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "hire_date|city": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4684999999999999,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "hire_date|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "employment_status"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6205,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "hire_date|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8935582322612765,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": -0.1018885032879574,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": -0.3147720387654044,
+        "target": 0.85
+      },
+      "hire_date|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "termination_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9384743399913602,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": 0.6135784802929092,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": 0.4905271602756296,
+        "target": 0.85
+      },
+      "salary|city": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6535000000000001,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "salary|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "employment_status"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9279999999999999,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "salary|hire_date": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "hire_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8981475433483697,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": -0.5162616738313296,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": -0.3125567605280688,
+        "target": 0.85
+      },
+      "salary|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9470340857243615,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": 0.24385286547180063,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": 0.1379210369205236,
+        "target": 0.85
+      },
+      "salary|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "termination_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9162777914976358,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": -0.35446876880664147,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": -0.18702435180191296,
+        "target": 0.85
+      },
+      "termination_date|city": {
+        "calculation_error": null,
+        "columns": [
+          "termination_date",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6535,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "termination_date|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "termination_date",
+          "employment_status"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.9735,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "termination_date|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "termination_date",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9822497139853066,
+        "source_association": null,
+        "source_sample_size": 113,
+        "source_signed_correlation": -0.19945633319335168,
+        "synthetic_sample_size": 232,
+        "synthetic_signed_correlation": -0.2349569052227386,
+        "target": 0.85
+      }
+    },
+    "column_shapes": {
+      "age": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.954,
+        "target": 0.9
+      },
+      "city": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.6735,
+        "target": 0.9
+      },
+      "department": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.851,
+        "target": 0.9
+      },
+      "employment_status": {
+        "meets_target": true,
+        "metric": "TVComplement",
+        "score": 1.0,
+        "target": 0.9
+      },
+      "hire_date": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.79,
+        "target": 0.9
+      },
+      "performance_score": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.8149745493107106,
+        "target": 0.9
+      },
+      "salary": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.949,
+        "target": 0.9
+      },
+      "termination_date": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.7625257883878573,
+        "target": 0.9
+      }
+    },
+    "conditional_missingness": {
+      "employee_note_missing|city": {
+        "association_similarity": 1.0,
+        "max_supported_probability_difference": 0.05062111801242236,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.107,
+        "source_probabilities": {
+          "group_001": 0.125,
+          "group_002": 0.09937888198757763,
+          "group_003": 0.0963855421686747,
+          "group_004": 0.07878787878787878,
+          "group_005": 0.11764705882352941,
+          "group_006": 0.12269938650306748
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 0.107,
+        "synthetic_probabilities": {
+          "group_001": 0.10178817056396149,
+          "group_002": 0.15,
+          "group_003": 0.11052631578947368,
+          "group_004": 0.11195928753180662,
+          "group_005": 0.11688311688311688,
+          "group_006": 0.10471204188481675
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "employee_note_missing|department": {
+        "association_similarity": 0.9583441351611879,
+        "max_supported_probability_difference": 0.047809647090884325,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.107,
+        "source_probabilities": {
+          "group_001": 0.13297872340425532,
+          "group_002": 0.0893854748603352,
+          "group_003": 0.10747663551401869,
+          "group_004": 0.11162790697674418,
+          "group_005": 0.09313725490196079
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 0.107,
+        "synthetic_probabilities": {
+          "group_001": 0.11764705882352941,
+          "group_002": 0.13719512195121952,
+          "group_003": 0.10802469135802469,
+          "group_004": 0.08555133079847908,
+          "group_005": 0.0860655737704918
+        },
+        "synthetic_strength": 0.04165586483881208,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "employee_note_missing|employment_status": {
+        "association_similarity": 1.0,
+        "max_supported_probability_difference": 0.008333333333333331,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.107,
+        "source_probabilities": {
+          "group_001": 0.10814094775212636,
+          "group_002": 0.11666666666666667,
+          "group_003": 0.09401709401709402
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1646,
+          "group_002": 120,
+          "group_003": 234
+        },
+        "synthetic_missing_rate": 0.107,
+        "synthetic_probabilities": {
+          "group_001": 0.10935601458080195,
+          "group_002": 0.10833333333333334,
+          "group_003": 0.08974358974358974
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "performance_score_missing|city": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.08433734939759036,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.057,
+        "source_probabilities": {
+          "group_001": 0.06770833333333333,
+          "group_002": 0.043478260869565216,
+          "group_003": 0.08433734939759036,
+          "group_004": 0.048484848484848485,
+          "group_005": 0.026143790849673203,
+          "group_006": 0.06748466257668712
+        },
+        "source_strength": 0.03908748528157323,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 0.0,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0,
+          "group_004": 0.0,
+          "group_005": 0.0,
+          "group_006": 0.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "performance_score_missing|department": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.0670391061452514,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.057,
+        "source_probabilities": {
+          "group_001": 0.06382978723404255,
+          "group_002": 0.0670391061452514,
+          "group_003": 0.056074766355140186,
+          "group_004": 0.04186046511627907,
+          "group_005": 0.058823529411764705
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 0.0,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0,
+          "group_004": 0.0,
+          "group_005": 0.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "performance_score_missing|employment_status": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.08333333333333333,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.057,
+        "source_probabilities": {
+          "group_001": 0.0583232077764277,
+          "group_002": 0.08333333333333333,
+          "group_003": 0.03418803418803419
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1646,
+          "group_002": 120,
+          "group_003": 234
+        },
+        "synthetic_missing_rate": 0.0,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "phone_missing|city": {
+        "association_similarity": 0.9799627607774706,
+        "max_supported_probability_difference": 0.03703233988585922,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.121,
+        "source_probabilities": {
+          "group_001": 0.11458333333333333,
+          "group_002": 0.11801242236024845,
+          "group_003": 0.12650602409638553,
+          "group_004": 0.11515151515151516,
+          "group_005": 0.1437908496732026,
+          "group_006": 0.11042944785276074
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 0.121,
+        "synthetic_probabilities": {
+          "group_001": 0.12242090784044017,
+          "group_002": 0.1,
+          "group_003": 0.08947368421052632,
+          "group_004": 0.15012722646310434,
+          "group_005": 0.12987012987012986,
+          "group_006": 0.1099476439790576
+        },
+        "synthetic_strength": 0.020037239222529424,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "phone_missing|department": {
+        "association_similarity": 1.0,
+        "max_supported_probability_difference": 0.020762365444883496,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.121,
+        "source_probabilities": {
+          "group_001": 0.1276595744680851,
+          "group_002": 0.13966480446927373,
+          "group_003": 0.1308411214953271,
+          "group_004": 0.11627906976744186,
+          "group_005": 0.09313725490196079
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 0.121,
+        "synthetic_probabilities": {
+          "group_001": 0.13494809688581316,
+          "group_002": 0.11890243902439024,
+          "group_003": 0.11419753086419752,
+          "group_004": 0.11787072243346007,
+          "group_005": 0.10655737704918032
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "phone_missing|employment_status": {
+        "association_similarity": 1.0,
+        "max_supported_probability_difference": 0.04166666666666666,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.121,
+        "source_probabilities": {
+          "group_001": 0.1227217496962333,
+          "group_002": 0.1,
+          "group_003": 0.11965811965811966
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1646,
+          "group_002": 120,
+          "group_003": 234
+        },
+        "synthetic_missing_rate": 0.121,
+        "synthetic_probabilities": {
+          "group_001": 0.12089914945321993,
+          "group_002": 0.14166666666666666,
+          "group_003": 0.1111111111111111
+        },
+        "synthetic_strength": 0.0,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "termination_date_missing|city": {
+        "association_similarity": 0.8960780570761391,
+        "max_supported_probability_difference": 0.10966810966810958,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.883,
+        "source_probabilities": {
+          "group_001": 0.9010416666666666,
+          "group_002": 0.8819875776397516,
+          "group_003": 0.8795180722891566,
+          "group_004": 0.8484848484848485,
+          "group_005": 0.8888888888888888,
+          "group_006": 0.8957055214723927
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 0.884,
+        "synthetic_probabilities": {
+          "group_001": 0.9078404401650619,
+          "group_002": 0.925,
+          "group_003": 0.8789473684210526,
+          "group_004": 0.8295165394402035,
+          "group_005": 0.7792207792207793,
+          "group_006": 0.9040139616055847
+        },
+        "synthetic_strength": 0.10392194292386098,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "termination_date_missing|department": {
+        "association_similarity": 0.9450693217819356,
+        "max_supported_probability_difference": 0.02947210186577065,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.883,
+        "source_probabilities": {
+          "group_001": 0.8351063829787234,
+          "group_002": 0.9106145251396648,
+          "group_003": 0.8878504672897196,
+          "group_004": 0.8697674418604651,
+          "group_005": 0.9117647058823529
+        },
+        "source_strength": 0.05951360567572283,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 0.884,
+        "synthetic_probabilities": {
+          "group_001": 0.8235294117647058,
+          "group_002": 0.9237804878048781,
+          "group_003": 0.9074074074074074,
+          "group_004": 0.8992395437262357,
+          "group_005": 0.9098360655737705
+        },
+        "synthetic_strength": 0.11444428389378719,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "termination_date_missing|employment_status": {
+        "association_similarity": 0.9905397679685289,
+        "max_supported_probability_difference": 0.01282051282051282,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.883,
+        "source_probabilities": {
+          "group_001": 1.0,
+          "group_002": 1.0,
+          "group_003": 0.0
+        },
+        "source_strength": 0.9994988724315722,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1646,
+          "group_002": 120,
+          "group_003": 234
+        },
+        "synthetic_missing_rate": 0.884,
+        "synthetic_probabilities": {
+          "group_001": 0.9993924665856622,
+          "group_002": 1.0,
+          "group_003": 0.01282051282051282
+        },
+        "synthetic_strength": 0.9900386404001011,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      }
+    },
+    "joint_missingness_patterns": {
+      "age|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "age|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "age|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "city|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "city|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "department|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "department|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "department|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "email|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "email|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "email|phone": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "email|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "employee_id|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "employee_id|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "employee_id|phone": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "employee_id|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "employment_status|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "employment_status|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "full_name|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "full_name|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "full_name|phone": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "full_name|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "hire_date|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "hire_date|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "hire_date|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "performance_score|employee_note": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.057,
+          0.107
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.844,
+          "01": 0.099,
+          "10": 0.049,
+          "11": 0.008
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "phone|age": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "phone|city": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "phone|department": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "phone|employee_note": {
+        "similarity": 0.998,
+        "source_missing_rates": [
+          0.121,
+          0.107
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.784,
+          "01": 0.095,
+          "10": 0.109,
+          "11": 0.012
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.785,
+          "01": 0.094,
+          "10": 0.108,
+          "11": 0.013
+        },
+        "total_variation_distance": 0.002000000000000001
+      },
+      "phone|employment_status": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "phone|hire_date": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "phone|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.121,
+          0.057
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.829,
+          "01": 0.05,
+          "10": 0.114,
+          "11": 0.007
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "phone|salary": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "phone|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.121,
+          0.883
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.103,
+          "01": 0.776,
+          "10": 0.014,
+          "11": 0.107
+        },
+        "synthetic_missing_rates": [
+          0.121,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.103,
+          "01": 0.776,
+          "10": 0.013,
+          "11": 0.108
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "salary|employee_note": {
+        "similarity": 1.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0
+      },
+      "salary|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "salary|termination_date": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.884
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.884,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "termination_date|city": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.883,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.0,
+          "10": 0.883,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.884,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.0,
+          "10": 0.884,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "termination_date|employee_note": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.883,
+          0.107
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.106,
+          "01": 0.011,
+          "10": 0.787,
+          "11": 0.096
+        },
+        "synthetic_missing_rates": [
+          0.884,
+          0.107
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.1055,
+          "01": 0.0105,
+          "10": 0.7875,
+          "11": 0.0965
+        },
+        "total_variation_distance": 0.0009999999999999723
+      },
+      "termination_date|employment_status": {
+        "similarity": 0.999,
+        "source_missing_rates": [
+          0.883,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.0,
+          "10": 0.883,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.884,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.0,
+          "10": 0.884,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0010000000000000009
+      },
+      "termination_date|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.883,
+          0.057
+        ],
+        "source_missingness_association": 0.016795725366089784,
+        "source_pattern_frequencies": {
+          "00": 0.113,
+          "01": 0.004,
+          "10": 0.83,
+          "11": 0.053
+        },
+        "synthetic_missing_rates": [
+          0.884,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.116,
+          "01": 0.0,
+          "10": 0.884,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      }
+    },
+    "low_support_pair_metrics": [],
+    "non_null_date_distributions": {
+      "hire_date": {
+        "absolute_quantile_difference_days": [
+          485.1,
+          1173.0,
+          1216.0,
+          590.75,
+          186.2
+        ],
+        "interquartile_range_ratio": 1.5109726950097777,
+        "mean_absolute_quantile_difference_days": 730.2099999999999,
+        "source_non_null_count": 1000,
+        "source_non_null_rate": 1.0,
+        "synthetic_non_null_count": 2000,
+        "synthetic_non_null_rate": 1.0
+      },
+      "termination_date": {
+        "absolute_quantile_difference_days": [
+          1461.3,
+          837.25,
+          262.5,
+          103.25,
+          65.1
+        ],
+        "interquartile_range_ratio": 0.5309904153354632,
+        "mean_absolute_quantile_difference_days": 545.88,
+        "source_non_null_count": 117,
+        "source_non_null_rate": 0.117,
+        "synthetic_non_null_count": 232,
+        "synthetic_non_null_rate": 0.116
+      }
+    },
+    "priority_profile_associations": {
+      "age|city": {
+        "absolute_difference": 0.3528706671731717,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0834121799899499,
+        "source_association": 0.0834121799899499,
+        "synthetic_association": 0.43628284716312166
+      },
+      "age|employment_status": {
+        "absolute_difference": 0.03970213977624111,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04520204903610421,
+        "source_association": 0.04520204903610421,
+        "synthetic_association": 0.005499909259863099
+      },
+      "age|performance_score": {
+        "absolute_difference": 0.23674978373748468,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04214582490449435,
+        "source_association": 0.04214582490449435,
+        "source_signed_association": 0.04214582490449435,
+        "synthetic_association": 0.27889560864197904,
+        "synthetic_signed_association": 0.27889560864197904
+      },
+      "age|salary": {
+        "absolute_difference": 0.16348095814609792,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.42719979206838543,
+        "source_association": 0.42719979206838543,
+        "source_signed_association": 0.42719979206838543,
+        "synthetic_association": 0.2637188339222875,
+        "synthetic_signed_association": 0.2637188339222875
+      },
+      "city|performance_score": {
+        "absolute_difference": 0.24123860749437714,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0455740686909391,
+        "source_association": 0.0455740686909391,
+        "synthetic_association": 0.28681267618531625
+      },
+      "department|age": {
+        "absolute_difference": 0.394573218855053,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.036437039979399476,
+        "source_association": 0.036437039979399476,
+        "synthetic_association": 0.43101025883445243
+      },
+      "department|city": {
+        "absolute_difference": 0.2612690785849881,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.2612690785849881
+      },
+      "department|employment_status": {
+        "absolute_difference": 0.032535691707549816,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04594307128024033,
+        "source_association": 0.04594307128024033,
+        "synthetic_association": 0.07847876298779015
+      },
+      "department|performance_score": {
+        "absolute_difference": 0.2529297814675976,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.08808370603334778,
+        "source_association": 0.08808370603334778,
+        "synthetic_association": 0.34101348750094534
+      },
+      "department|salary": {
+        "absolute_difference": 0.04990629593940943,
+        "importance": "critical",
+        "profile_strength": 0.582745341531528,
+        "source_association": 0.582745341531528,
+        "synthetic_association": 0.6326516374709374
+      },
+      "employment_status|city": {
+        "absolute_difference": 0.07542556107724929,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.07542556107724929
+      },
+      "employment_status|performance_score": {
+        "absolute_difference": 0.006664187431118324,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.06674238221639897,
+        "source_association": 0.06674238221639897,
+        "synthetic_association": 0.0734065696475173
+      },
+      "salary|city": {
+        "absolute_difference": 0.22418402035522583,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.05985402589780142,
+        "source_association": 0.05985402589780142,
+        "synthetic_association": 0.28403804625302725
+      },
+      "salary|employment_status": {
+        "absolute_difference": 0.005366940678768667,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.05084976326787604,
+        "source_association": 0.05084976326787604,
+        "synthetic_association": 0.04548282258910737
+      },
+      "salary|performance_score": {
+        "absolute_difference": 0.09241094850632739,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.2206288550327371,
+        "source_association": 0.2206288550327371,
+        "source_signed_association": 0.2206288550327371,
+        "synthetic_association": 0.12821790652640971,
+        "synthetic_signed_association": 0.12821790652640971
+      }
+    },
+    "rare_category_behavior": {
+      "categorical_columns_evaluated": 3,
+      "category_labels_persisted": false,
+      "source_rare_category_count_support_le_10": 0,
+      "synthetic_rows_containing_at_least_one_source_rare_category": 0,
+      "synthetic_rows_with_unseen_category": 0
+    },
+    "schema": {
+      "actual_row_count": 2000,
+      "logical_types_compatible": true,
+      "physical_dtypes": {
+        "age": {
+          "source": "int64",
+          "synthetic": "int64"
+        },
+        "city": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "department": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "email": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "employee_id": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "employee_note": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "employment_status": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "full_name": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "hire_date": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "performance_score": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "phone": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "salary": {
+          "source": "int64",
+          "synthetic": "int64"
+        },
+        "termination_date": {
+          "source": "object",
+          "synthetic": "object"
+        }
+      },
+      "requested_row_count": 2000,
+      "row_count_valid": true,
+      "same_column_names_and_order": true
+    },
+    "unscorable_column_metrics": [],
+    "unscorable_pair_metrics": []
+  },
+  "metadata_compatibility": {
+    "metadata_error_reported": [],
+    "sdv_version": "2.2.0",
+    "shared_approved_metadata_builder": true
+  },
+  "privacy_run": false,
+  "raw_backend_before_repairs": {
+    "approved_constraint_violations": {
+      "a16648ad20dc9fe3740f": 32
+    },
+    "column_pair_trends": {
+      "age|city": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.626,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "age|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "employment_status"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.849,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "age|hire_date": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "hire_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8775625001997789,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": -0.3636844918333318,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": -0.6085594914337741,
+        "target": 0.85
+      },
+      "age|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.877907218471836,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": 0.04414586075228554,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": 0.28833142380861376,
+        "target": 0.85
+      },
+      "age|salary": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "salary"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9148519787449002,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": 0.44571548344961914,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": 0.6160115259598188,
+        "target": 0.85
+      },
+      "age|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "age",
+          "termination_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.903373025172571,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": -0.28674165620025904,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": -0.47999560585511697,
+        "target": 0.85
+      },
+      "city|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "city",
+          "performance_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.5800000000000001,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|age": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "age"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7285000000000001,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|city": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6120000000000001,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "employment_status"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.7959999999999999,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|hire_date": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "hire_date"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.583,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "performance_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6945000000000001,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|salary": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "salary"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.784,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "department|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "department",
+          "termination_date"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.8165,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "employment_status|city": {
+        "calculation_error": null,
+        "columns": [
+          "employment_status",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6195,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "employment_status|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "employment_status",
+          "performance_score"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.747,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "hire_date|city": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.4684999999999999,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "hire_date|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "employment_status"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.574,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "hire_date|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.8935582322612765,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": -0.1018885032879574,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": -0.3147720387654044,
+        "target": 0.85
+      },
+      "hire_date|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "hire_date",
+          "termination_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9303240877459933,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": 0.6135784802929092,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": 0.47422665578489587,
+        "target": 0.85
+      },
+      "salary|city": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6355000000000002,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "salary|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "employment_status"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.84,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "salary|hire_date": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "hire_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9122434401908858,
+        "source_association": null,
+        "source_sample_size": 1000,
+        "source_signed_correlation": -0.5162616738313296,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": -0.6917747934495581,
+        "target": 0.85
+      },
+      "salary|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9305603203811449,
+        "source_association": null,
+        "source_sample_size": 943,
+        "source_signed_correlation": 0.24385286547180063,
+        "synthetic_sample_size": 2000,
+        "synthetic_signed_correlation": 0.38273222470951085,
+        "target": 0.85
+      },
+      "salary|termination_date": {
+        "calculation_error": null,
+        "columns": [
+          "salary",
+          "termination_date"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.9315120481951741,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": -0.35446876880664147,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": -0.4914446724162933,
+        "target": 0.85
+      },
+      "termination_date|city": {
+        "calculation_error": null,
+        "columns": [
+          "termination_date",
+          "city"
+        ],
+        "meets_target": false,
+        "metric": "ContingencySimilarity",
+        "score": 0.6355,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "termination_date|employment_status": {
+        "calculation_error": null,
+        "columns": [
+          "termination_date",
+          "employment_status"
+        ],
+        "meets_target": true,
+        "metric": "ContingencySimilarity",
+        "score": 0.871,
+        "source_association": null,
+        "source_sample_size": 117,
+        "source_signed_correlation": null,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": null,
+        "target": 0.85
+      },
+      "termination_date|performance_score": {
+        "calculation_error": null,
+        "columns": [
+          "termination_date",
+          "performance_score"
+        ],
+        "meets_target": true,
+        "metric": "CorrelationSimilarity",
+        "score": 0.963687033970336,
+        "source_association": null,
+        "source_sample_size": 113,
+        "source_signed_correlation": -0.19945633319335168,
+        "synthetic_sample_size": 95,
+        "synthetic_signed_correlation": -0.12683040113402366,
+        "target": 0.85
+      }
+    },
+    "column_shapes": {
+      "age": {
+        "meets_target": true,
+        "metric": "KSComplement",
+        "score": 0.954,
+        "target": 0.9
+      },
+      "city": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.6735,
+        "target": 0.9
+      },
+      "department": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.851,
+        "target": 0.9
+      },
+      "employment_status": {
+        "meets_target": false,
+        "metric": "TVComplement",
+        "score": 0.8734999999999999,
+        "target": 0.9
+      },
+      "hire_date": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.79,
+        "target": 0.9
+      },
+      "performance_score": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.8149745493107106,
+        "target": 0.9
+      },
+      "salary": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.8745,
+        "target": 0.9
+      },
+      "termination_date": {
+        "meets_target": false,
+        "metric": "KSComplement",
+        "score": 0.7233468286099864,
+        "target": 0.9
+      }
+    },
+    "conditional_missingness": {
+      "employee_note_missing|city": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.9212121212121213,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.107,
+        "source_probabilities": {
+          "group_001": 0.125,
+          "group_002": 0.09937888198757763,
+          "group_003": 0.0963855421686747,
+          "group_004": 0.07878787878787878,
+          "group_005": 0.11764705882352941,
+          "group_006": 0.12269938650306748
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 1.0,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": 1.0,
+          "group_003": 1.0,
+          "group_004": 1.0,
+          "group_005": 1.0,
+          "group_006": 1.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "employee_note_missing|department": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.9106145251396648,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.107,
+        "source_probabilities": {
+          "group_001": 0.13297872340425532,
+          "group_002": 0.0893854748603352,
+          "group_003": 0.10747663551401869,
+          "group_004": 0.11162790697674418,
+          "group_005": 0.09313725490196079
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 1.0,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": 1.0,
+          "group_003": 1.0,
+          "group_004": 1.0,
+          "group_005": 1.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "employee_note_missing|employment_status": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.905982905982906,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.107,
+        "source_probabilities": {
+          "group_001": 0.10814094775212636,
+          "group_002": 0.11666666666666667,
+          "group_003": 0.09401709401709402
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1899,
+          "group_002": 0,
+          "group_003": 101
+        },
+        "synthetic_missing_rate": 1.0,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": null,
+          "group_003": 1.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {
+          "group_002": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "performance_score_missing|city": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.08433734939759036,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.057,
+        "source_probabilities": {
+          "group_001": 0.06770833333333333,
+          "group_002": 0.043478260869565216,
+          "group_003": 0.08433734939759036,
+          "group_004": 0.048484848484848485,
+          "group_005": 0.026143790849673203,
+          "group_006": 0.06748466257668712
+        },
+        "source_strength": 0.03908748528157323,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 0.0,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0,
+          "group_004": 0.0,
+          "group_005": 0.0,
+          "group_006": 0.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "performance_score_missing|department": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.0670391061452514,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.057,
+        "source_probabilities": {
+          "group_001": 0.06382978723404255,
+          "group_002": 0.0670391061452514,
+          "group_003": 0.056074766355140186,
+          "group_004": 0.04186046511627907,
+          "group_005": 0.058823529411764705
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 0.0,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": 0.0,
+          "group_003": 0.0,
+          "group_004": 0.0,
+          "group_005": 0.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "performance_score_missing|employment_status": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.0583232077764277,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.057,
+        "source_probabilities": {
+          "group_001": 0.0583232077764277,
+          "group_002": 0.08333333333333333,
+          "group_003": 0.03418803418803419
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1899,
+          "group_002": 0,
+          "group_003": 101
+        },
+        "synthetic_missing_rate": 0.0,
+        "synthetic_probabilities": {
+          "group_001": 0.0,
+          "group_002": null,
+          "group_003": 0.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {
+          "group_002": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "phone_missing|city": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.8895705521472392,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.121,
+        "source_probabilities": {
+          "group_001": 0.11458333333333333,
+          "group_002": 0.11801242236024845,
+          "group_003": 0.12650602409638553,
+          "group_004": 0.11515151515151516,
+          "group_005": 0.1437908496732026,
+          "group_006": 0.11042944785276074
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 1.0,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": 1.0,
+          "group_003": 1.0,
+          "group_004": 1.0,
+          "group_005": 1.0,
+          "group_006": 1.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "phone_missing|department": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.9068627450980392,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.121,
+        "source_probabilities": {
+          "group_001": 0.1276595744680851,
+          "group_002": 0.13966480446927373,
+          "group_003": 0.1308411214953271,
+          "group_004": 0.11627906976744186,
+          "group_005": 0.09313725490196079
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 1.0,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": 1.0,
+          "group_003": 1.0,
+          "group_004": 1.0,
+          "group_005": 1.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "phone_missing|employment_status": {
+        "association_similarity": null,
+        "max_supported_probability_difference": 0.8803418803418803,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.121,
+        "source_probabilities": {
+          "group_001": 0.1227217496962333,
+          "group_002": 0.1,
+          "group_003": 0.11965811965811966
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1899,
+          "group_002": 0,
+          "group_003": 101
+        },
+        "synthetic_missing_rate": 1.0,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": null,
+          "group_003": 1.0
+        },
+        "synthetic_strength": null,
+        "unsupported_groups": {
+          "group_002": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      },
+      "termination_date_missing|city": {
+        "association_similarity": 0.8092998096932685,
+        "max_supported_probability_difference": 0.09301242236024843,
+        "source_group_support": {
+          "group_001": 192,
+          "group_002": 161,
+          "group_003": 166,
+          "group_004": 165,
+          "group_005": 153,
+          "group_006": 163
+        },
+        "source_missing_rate": 0.883,
+        "source_probabilities": {
+          "group_001": 0.9010416666666666,
+          "group_002": 0.8819875776397516,
+          "group_003": 0.8795180722891566,
+          "group_004": 0.8484848484848485,
+          "group_005": 0.8888888888888888,
+          "group_006": 0.8957055214723927
+        },
+        "source_strength": 0.0,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005",
+          "group_006"
+        ],
+        "synthetic_group_support": {
+          "group_001": 727,
+          "group_002": 40,
+          "group_003": 190,
+          "group_004": 393,
+          "group_005": 77,
+          "group_006": 573
+        },
+        "synthetic_missing_rate": 0.9525,
+        "synthetic_probabilities": {
+          "group_001": 0.9807427785419532,
+          "group_002": 0.975,
+          "group_003": 0.9368421052631579,
+          "group_004": 0.8854961832061069,
+          "group_005": 0.8571428571428571,
+          "group_006": 0.9790575916230366
+        },
+        "synthetic_strength": 0.19070019030673147,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "termination_date_missing|department": {
+        "association_similarity": 0.8582811966899253,
+        "max_supported_probability_difference": 0.09671743394484833,
+        "source_group_support": {
+          "group_001": 188,
+          "group_002": 179,
+          "group_003": 214,
+          "group_004": 215,
+          "group_005": 204
+        },
+        "source_missing_rate": 0.883,
+        "source_probabilities": {
+          "group_001": 0.8351063829787234,
+          "group_002": 0.9106145251396648,
+          "group_003": 0.8878504672897196,
+          "group_004": 0.8697674418604651,
+          "group_005": 0.9117647058823529
+        },
+        "source_strength": 0.05951360567572283,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003",
+          "group_004",
+          "group_005"
+        ],
+        "synthetic_group_support": {
+          "group_001": 578,
+          "group_002": 328,
+          "group_003": 324,
+          "group_004": 526,
+          "group_005": 244
+        },
+        "synthetic_missing_rate": 0.9525,
+        "synthetic_probabilities": {
+          "group_001": 0.889273356401384,
+          "group_002": 1.0,
+          "group_003": 0.9845679012345679,
+          "group_004": 0.9524714828897338,
+          "group_005": 0.9959016393442623
+        },
+        "synthetic_strength": 0.20123240898579747,
+        "unsupported_groups": {},
+        "unsupported_source_groups": {}
+      },
+      "termination_date_missing|employment_status": {
+        "association_similarity": 0.9687987796337487,
+        "max_supported_probability_difference": 0.0594059405940594,
+        "source_group_support": {
+          "group_001": 823,
+          "group_002": 60,
+          "group_003": 117
+        },
+        "source_missing_rate": 0.883,
+        "source_probabilities": {
+          "group_001": 1.0,
+          "group_002": 1.0,
+          "group_003": 0.0
+        },
+        "source_strength": 0.9994988724315722,
+        "supported_groups": [
+          "group_001",
+          "group_002",
+          "group_003"
+        ],
+        "synthetic_group_support": {
+          "group_001": 1899,
+          "group_002": 0,
+          "group_003": 101
+        },
+        "synthetic_missing_rate": 0.9525,
+        "synthetic_probabilities": {
+          "group_001": 1.0,
+          "group_002": null,
+          "group_003": 0.0594059405940594
+        },
+        "synthetic_strength": 0.9682976520653209,
+        "unsupported_groups": {
+          "group_002": "synthetic support below minimum"
+        },
+        "unsupported_source_groups": {}
+      }
+    },
+    "joint_missingness_patterns": {
+      "age|employee_note": {
+        "similarity": 0.10699999999999998,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.893
+      },
+      "age|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "age|termination_date": {
+        "similarity": 0.9305,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.9525,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0695
+      },
+      "city|employee_note": {
+        "similarity": 0.10699999999999998,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.893
+      },
+      "city|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "department|employee_note": {
+        "similarity": 0.10699999999999998,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.893
+      },
+      "department|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "department|termination_date": {
+        "similarity": 0.9305,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.9525,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0695
+      },
+      "email|employee_note": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "email|performance_score": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "email|phone": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "email|termination_date": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0475,
+          "11": 0.9525
+        },
+        "total_variation_distance": 1.0
+      },
+      "employee_id|employee_note": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "employee_id|performance_score": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "employee_id|phone": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "employee_id|termination_date": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0475,
+          "11": 0.9525
+        },
+        "total_variation_distance": 1.0
+      },
+      "employment_status|employee_note": {
+        "similarity": 0.10699999999999998,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.893
+      },
+      "employment_status|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "full_name|employee_note": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "full_name|performance_score": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "full_name|phone": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.121
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.121,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 1.0
+      },
+      "full_name|termination_date": {
+        "similarity": 0.0,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0475,
+          "11": 0.9525
+        },
+        "total_variation_distance": 1.0
+      },
+      "hire_date|employee_note": {
+        "similarity": 0.10699999999999998,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.893
+      },
+      "hire_date|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "hire_date|termination_date": {
+        "similarity": 0.9305,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.9525,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0695
+      },
+      "performance_score|employee_note": {
+        "similarity": 0.09899999999999998,
+        "source_missing_rates": [
+          0.057,
+          0.107
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.844,
+          "01": 0.099,
+          "10": 0.049,
+          "11": 0.008
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.901
+      },
+      "phone|age": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.879
+      },
+      "phone|city": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.879
+      },
+      "phone|department": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.879
+      },
+      "phone|employee_note": {
+        "similarity": 0.01200000000000001,
+        "source_missing_rates": [
+          0.121,
+          0.107
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.784,
+          "01": 0.095,
+          "10": 0.109,
+          "11": 0.012
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 1.0
+        },
+        "total_variation_distance": 0.988
+      },
+      "phone|employment_status": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.879
+      },
+      "phone|hire_date": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.879
+      },
+      "phone|performance_score": {
+        "similarity": 0.11399999999999999,
+        "source_missing_rates": [
+          0.121,
+          0.057
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.829,
+          "01": 0.05,
+          "10": 0.114,
+          "11": 0.007
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.886
+      },
+      "phone|salary": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.879,
+          "01": 0.0,
+          "10": 0.121,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 1.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.879
+      },
+      "phone|termination_date": {
+        "similarity": 0.121,
+        "source_missing_rates": [
+          0.121,
+          0.883
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.103,
+          "01": 0.776,
+          "10": 0.014,
+          "11": 0.107
+        },
+        "synthetic_missing_rates": [
+          1.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0475,
+          "11": 0.9525
+        },
+        "total_variation_distance": 0.879
+      },
+      "salary|employee_note": {
+        "similarity": 0.10699999999999998,
+        "source_missing_rates": [
+          0.0,
+          0.107
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.893,
+          "01": 0.107,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 1.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.893
+      },
+      "salary|performance_score": {
+        "similarity": 0.943,
+        "source_missing_rates": [
+          0.0,
+          0.057
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.943,
+          "01": 0.057,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 1.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.05700000000000002
+      },
+      "salary|termination_date": {
+        "similarity": 0.9305,
+        "source_missing_rates": [
+          0.0,
+          0.883
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.883,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.0,
+          0.9525
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.9525,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0695
+      },
+      "termination_date|city": {
+        "similarity": 0.9305,
+        "source_missing_rates": [
+          0.883,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.0,
+          "10": 0.883,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.9525,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.0,
+          "10": 0.9525,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0695
+      },
+      "termination_date|employee_note": {
+        "similarity": 0.10699999999999987,
+        "source_missing_rates": [
+          0.883,
+          0.107
+        ],
+        "source_missingness_association": 0.0,
+        "source_pattern_frequencies": {
+          "00": 0.106,
+          "01": 0.011,
+          "10": 0.787,
+          "11": 0.096
+        },
+        "synthetic_missing_rates": [
+          0.9525,
+          1.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0,
+          "01": 0.0475,
+          "10": 0.0,
+          "11": 0.9525
+        },
+        "total_variation_distance": 0.8930000000000001
+      },
+      "termination_date|employment_status": {
+        "similarity": 0.9305,
+        "source_missing_rates": [
+          0.883,
+          0.0
+        ],
+        "source_missingness_association": null,
+        "source_pattern_frequencies": {
+          "00": 0.117,
+          "01": 0.0,
+          "10": 0.883,
+          "11": 0.0
+        },
+        "synthetic_missing_rates": [
+          0.9525,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.0,
+          "10": 0.9525,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.0695
+      },
+      "termination_date|performance_score": {
+        "similarity": 0.8775,
+        "source_missing_rates": [
+          0.883,
+          0.057
+        ],
+        "source_missingness_association": 0.016795725366089784,
+        "source_pattern_frequencies": {
+          "00": 0.113,
+          "01": 0.004,
+          "10": 0.83,
+          "11": 0.053
+        },
+        "synthetic_missing_rates": [
+          0.9525,
+          0.0
+        ],
+        "synthetic_pattern_frequencies": {
+          "00": 0.0475,
+          "01": 0.0,
+          "10": 0.9525,
+          "11": 0.0
+        },
+        "total_variation_distance": 0.12250000000000003
+      }
+    },
+    "low_support_pair_metrics": [],
+    "non_null_date_distributions": {
+      "hire_date": {
+        "absolute_quantile_difference_days": [
+          485.1,
+          1173.0,
+          1216.0,
+          590.75,
+          186.2
+        ],
+        "interquartile_range_ratio": 1.5109726950097777,
+        "mean_absolute_quantile_difference_days": 730.2099999999999,
+        "source_non_null_count": 1000,
+        "source_non_null_rate": 1.0,
+        "synthetic_non_null_count": 2000,
+        "synthetic_non_null_rate": 1.0
+      },
+      "termination_date": {
+        "absolute_quantile_difference_days": [
+          1501.6,
+          622.0,
+          1.0,
+          533.5,
+          183.8
+        ],
+        "interquartile_range_ratio": 0.26166134185303513,
+        "mean_absolute_quantile_difference_days": 568.38,
+        "source_non_null_count": 117,
+        "source_non_null_rate": 0.117,
+        "synthetic_non_null_count": 95,
+        "synthetic_non_null_rate": 0.0475
+      }
+    },
+    "priority_profile_associations": {
+      "age|city": {
+        "absolute_difference": 0.3528706671731717,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0834121799899499,
+        "source_association": 0.0834121799899499,
+        "synthetic_association": 0.43628284716312166
+      },
+      "age|employment_status": {
+        "absolute_difference": 0.039257611490774495,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04520204903610421,
+        "source_association": 0.04520204903610421,
+        "synthetic_association": 0.005944437545329714
+      },
+      "age|performance_score": {
+        "absolute_difference": 0.23674978373748468,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04214582490449435,
+        "source_association": 0.04214582490449435,
+        "source_signed_association": 0.04214582490449435,
+        "synthetic_association": 0.27889560864197904,
+        "synthetic_signed_association": 0.27889560864197904
+      },
+      "age|salary": {
+        "absolute_difference": 0.2082433133488617,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.42719979206838543,
+        "source_association": 0.42719979206838543,
+        "source_signed_association": 0.42719979206838543,
+        "synthetic_association": 0.6354431054172471,
+        "synthetic_signed_association": 0.6354431054172471
+      },
+      "city|performance_score": {
+        "absolute_difference": 0.24123860749437714,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0455740686909391,
+        "source_association": 0.0455740686909391,
+        "synthetic_association": 0.28681267618531625
+      },
+      "department|age": {
+        "absolute_difference": 0.394573218855053,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.036437039979399476,
+        "source_association": 0.036437039979399476,
+        "synthetic_association": 0.43101025883445243
+      },
+      "department|city": {
+        "absolute_difference": 0.2612690785849881,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.2612690785849881
+      },
+      "department|employment_status": {
+        "absolute_difference": 0.16613339511318556,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.04594307128024033,
+        "source_association": 0.04594307128024033,
+        "synthetic_association": 0.2120764663934259
+      },
+      "department|performance_score": {
+        "absolute_difference": 0.2529297814675976,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.08808370603334778,
+        "source_association": 0.08808370603334778,
+        "synthetic_association": 0.34101348750094534
+      },
+      "department|salary": {
+        "absolute_difference": 0.007958092127717142,
+        "importance": "critical",
+        "profile_strength": 0.582745341531528,
+        "source_association": 0.582745341531528,
+        "synthetic_association": 0.5747872494038109
+      },
+      "employment_status|city": {
+        "absolute_difference": 0.1980370410508176,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.0,
+        "source_association": 0.0,
+        "synthetic_association": 0.1980370410508176
+      },
+      "employment_status|performance_score": {
+        "absolute_difference": 0.010122246593135133,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.06674238221639897,
+        "source_association": 0.06674238221639897,
+        "synthetic_association": 0.05662013562326384
+      },
+      "salary|city": {
+        "absolute_difference": 0.43347620914834073,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.05985402589780142,
+        "source_association": 0.05985402589780142,
+        "synthetic_association": 0.49333023504614215
+      },
+      "salary|employment_status": {
+        "absolute_difference": 0.031145071398536093,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.05084976326787604,
+        "source_association": 0.05084976326787604,
+        "synthetic_association": 0.019704691869339947
+      },
+      "salary|performance_score": {
+        "absolute_difference": 0.14928436536984124,
+        "importance": "observed_or_weak",
+        "profile_strength": 0.2206288550327371,
+        "source_association": 0.2206288550327371,
+        "source_signed_association": 0.2206288550327371,
+        "synthetic_association": 0.36991322040257835,
+        "synthetic_signed_association": 0.36991322040257835
+      }
+    },
+    "schema": {
+      "actual_row_count": 2000,
+      "logical_types_compatible": true,
+      "physical_dtypes": {
+        "age": {
+          "source": "int64",
+          "synthetic": "int64"
+        },
+        "city": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "department": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "email": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "employee_id": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "employee_note": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "employment_status": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "full_name": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "hire_date": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "performance_score": {
+          "source": "float64",
+          "synthetic": "float64"
+        },
+        "phone": {
+          "source": "object",
+          "synthetic": "object"
+        },
+        "salary": {
+          "source": "int64",
+          "synthetic": "int64"
+        },
+        "termination_date": {
+          "source": "object",
+          "synthetic": "object"
+        }
+      },
+      "requested_row_count": 2000,
+      "row_count_valid": true,
+      "same_column_names_and_order": true
+    },
+    "unscorable_column_metrics": [],
+    "unscorable_pair_metrics": []
+  },
+  "raw_date_metric_corrected_ns_normalization": {
+    "hire_date": 0.79,
+    "termination_date": 0.7233468286099864
+  },
+  "raw_date_metric_original_pre_fix": {
+    "hire_date": 0.79,
+    "termination_date": 0.7233468286099864
+  },
+  "requested_rows": 2000,
+  "runtime": {
+    "end_to_end_wall_seconds": 29.97087616706267,
+    "fit_seconds": 10.728572249994613,
+    "memory_limitations": "Process RSS is a cumulative high-water mark, not isolated per run; per-run peak memory is not measurable without adding intrusive instrumentation.",
+    "mocked_narrative_seconds": 0.005656551104038954,
+    "preprocessing_postprocessing_evaluation_seconds": 18.05472049000673,
+    "process_peak_rss_bytes_cumulative": 460128256,
+    "sampling_seconds": 0.01953679195139557,
+    "structured_generation_seconds": 28.80282953195274
+  },
+  "seed": 2026,
+  "source_rows": 1000,
+  "source_unchanged": true,
+  "training_columns": [
+    "department",
+    "age",
+    "salary",
+    "hire_date",
+    "termination_date",
+    "__datasynth_missing_0000",
+    "employment_status",
+    "city",
+    "performance_score",
+    "__datasynth_missing_0001"
+  ],
+  "training_configuration": {
+    "batch_size": 100,
+    "compress_dims": [
+      128,
+      128
+    ],
+    "decompress_dims": [
+      128,
+      128
+    ],
+    "embedding_dim": 64,
+    "enable_gpu": false,
+    "enforce_min_max_values": true,
+    "enforce_rounding": true,
+    "epochs": 100
+  },
+  "validation_results": {
+    "all_columns_accounted_for": true,
+    "approved_constraints_preserved": true,
+    "conditional_missingness_mask_integrity": true,
+    "direct_identifier_values_not_copied": true,
+    "generated_record_ids_unique": true,
+    "known_sensitive_values_absent": true,
+    "logical_dtypes_preserved": true,
+    "narrative_generation_complete": true,
+    "narrative_similarity_checks_completed": true,
+    "requested_row_count_met": true,
+    "residual_sensitive_patterns_absent": true,
+    "schema_names_order_preserved": true,
+    "source_business_record_matches_reported": true,
+    "source_unchanged": true,
+    "text_consistency_verified": true,
+    "text_missingness_pattern_preserved_in_rate": true,
+    "training_excludes_direct_identifiers_and_free_text": true
+  }
+}

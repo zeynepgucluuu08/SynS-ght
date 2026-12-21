@@ -1,0 +1,56 @@
+{
+  "comparisons": [
+    {
+      "variant": "Frozen pre-change implementation",
+      "state": "FROZEN; behavior was not reconstructed or rerun after modifications",
+      "regression_tests": "122 passed, 3 warnings, 40.25 seconds",
+      "actual_discovery_timing": "NOT MEASURED before change",
+      "live_gateway_inference": "NOT MEASURED"
+    },
+    {
+      "variant": "Deterministic identity masking",
+      "state": "IMPLEMENTED; evaluated using separately annotated fictional fixtures",
+      "precision": 1.0,
+      "recall": 1.0,
+      "false_negatives": 0,
+      "coverage_failures": 0,
+      "interpretation": "Fixture ground truth only; not a completeness guarantee"
+    },
+    {
+      "variant": "Concurrency 1 / 2 / 4",
+      "state": "MOCK-ONLY in-process fixed 2ms delay; no Gateway capacity claim",
+      "results_file": "mock_results.json"
+    },
+    {
+      "variant": "Batch sizes 10 / 20 / 30",
+      "state": "MOCK-ONLY; exact local character-budget checks; model context budget unverified",
+      "results_file": "mock_results.json"
+    },
+    {
+      "variant": "Compact prompt task instruction",
+      "state": "Text instruction shortened; schema and system prompt retained",
+      "baseline_instruction_chars": 292,
+      "compact_instruction_chars": 198,
+      "character_reduction_percent": 32.19,
+      "token_impact": "NOT MEASURED with the configured model tokenizer"
+    },
+    {
+      "variant": "Combined optimized configuration",
+      "state": "MOCK-ONLY explorations; production defaults remain concurrency=1 and batch_size=10",
+      "results_file": "mock_results.json"
+    }
+  ],
+  "live_performance": "NOT MEASURED",
+  "server_side_local_only_restrictions": "UNVERIFIED",
+  "post_change_regression_tests": "129 passed, 3 warnings, 38.13 seconds",
+  "mock_benchmark_validation": {
+    "records": 14,
+    "coverage_failures": 0,
+    "minimum_fixture_precision": 1.0,
+    "minimum_fixture_recall": 1.0,
+    "annotated_false_negatives": 0,
+    "timing_interpretation": "Mock-only; not real model throughput"
+  },
+  "baseline_actual_wall_time_comparable_to_new": false,
+  "reason": "Frozen snapshot had no P1-A telemetry/benchmark harness; re-running old Gateway code with live inference is not authorized, and mock timing cannot represent the real model."
+}

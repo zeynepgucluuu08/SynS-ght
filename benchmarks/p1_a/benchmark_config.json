@@ -1,0 +1,15 @@
+{
+  "seed": 20261217,
+  "fixtures": [
+    {"name": "insurance_repetitive_1k", "kind": "repetitive", "rows": 1000},
+    {"name": "insurance_diverse_1k", "kind": "diverse", "rows": 1000},
+    {"name": "insurance_scaling_10k", "kind": "scaling", "rows": 10000}
+  ],
+  "isolated_scheduler_concurrency": [1, 2, 4],
+  "candidate_batch_sizes": [10, 20, 30],
+  "default_concurrency": 1,
+  "default_batch_size": 10,
+  "live_gateway_inference": false,
+  "mock_latency_ms": 2,
+  "security_authorization": "No live dataset inference authorized or attempted; local-only server restrictions are unverified."
+}

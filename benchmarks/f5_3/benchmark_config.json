@@ -1,0 +1,81 @@
+{
+  "phase": "F5.3",
+  "baseline": {
+    "phase": "F5.2",
+    "source_snapshot": "benchmarks/f5_3/baseline/source_snapshot",
+    "dependency_manifest": "benchmarks/f5_3/baseline/dependencies.txt",
+    "aggregate_results": "benchmarks/f5_3/baseline/f5_2_results.json",
+    "harness_snapshot": "benchmarks/f5_3/baseline/harness_snapshot"
+  },
+  "environment": {
+    "python": "3.11",
+    "sdv": "2.2.0",
+    "sdmetrics": "0.33.1",
+    "execution": "local CPU only; no external inference or training services"
+  },
+  "candidates": ["gaussian_copula", "ctgan", "tvae"],
+  "training_parameters": {
+    "gaussian_copula": {
+      "parameters": "Existing F5.2 GaussianCopulaSynthesizer defaults; enforce_min_max_values=true; enforce_rounding=true"
+    },
+    "ctgan": {
+      "epochs": 100,
+      "batch_size": 100,
+      "pac": 10,
+      "embedding_dim": 64,
+      "generator_dim": [128, 128],
+      "discriminator_dim": [128, 128],
+      "enable_gpu": false,
+      "enforce_min_max_values": true,
+      "enforce_rounding": true
+    },
+    "tvae": {
+      "epochs": 100,
+      "batch_size": 100,
+      "embedding_dim": 64,
+      "compress_dims": [128, 128],
+      "decompress_dims": [128, 128],
+      "enable_gpu": false,
+      "enforce_min_max_values": true,
+      "enforce_rounding": true
+    }
+  },
+  "pilot": {
+    "seed": 42,
+    "fixture": "existing generalization source, 600 rows",
+    "generated_rows": 180,
+    "candidate_order": ["gaussian_copula", "ctgan", "tvae"]
+  },
+  "full_benchmark": {
+    "seeds": [42, 123, 2026],
+    "fixtures": [
+      {"name": "employee", "source_rows": 1000, "generated_rows": [1000, 2000], "existing_seed": 42},
+      {"name": "orders", "source_rows": 160, "generated_rows": [160, 320], "existing_seed": 73},
+      {"name": "generalization", "source_rows": 600, "generated_rows": [900], "existing_seed": 811},
+      {"name": "unseen_urban_forestry", "source_rows": 600, "generated_rows": [900], "fixture_seed": 1709, "tuning_use": false}
+    ],
+    "privacy_split": {
+      "training_fraction": 0.8,
+      "split_seed": 2026,
+      "close_distance_threshold": 0.01,
+      "date_normalization": "Normalize datetime values to datetime64[ns] before extracting epoch days; use training-only IQR scaling."
+    },
+    "targets": {
+      "column_shape_similarity": 0.9,
+      "pair_trend_similarity": 0.85,
+      "conditional_missingness_similarity": 0.9,
+      "supported_conditional_probability_max_error": 0.05,
+      "joint_missingness_similarity": 0.95,
+      "date_shape_similarity": 0.9,
+      "approved_constraint_violations": 0
+    },
+    "date_metric": "SDMetrics KSComplement on datetime64[ns] evaluation series; same metric definition as F5.2, with corrected consistent datetime units.",
+    "postprocessing": "Existing F5.2 conditional missingness model, conditional numeric sampling, approved constraints, logical type restoration, and identity generation are applied identically to all candidates."
+  },
+  "artifact_policy": {
+    "persist_raw_source_or_synthetic_rows": false,
+    "persist_sensitive_mappings": false,
+    "persist_trained_model_artifacts": false,
+    "export_authorized": false
+  }
+}

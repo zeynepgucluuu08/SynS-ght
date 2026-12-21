@@ -1,0 +1,17 @@
+{
+  "fixture_policy": "All names, identifiers, notes, addresses, telephone numbers, and payment values are fictional; no live data is used.",
+  "identity_columns": {
+    "record_id": "synthetic_record_identifier",
+    "full_name": "fictional_person_name",
+    "email": "fictional_email",
+    "national_id": "fictional_direct_identifier",
+    "mailing_address": "fictional_postal_address"
+  },
+  "narrative_cases": [
+    "Exact boundary-delimited mentions of the row's structured name, email, national ID, and mailing address are sensitive spans.",
+    "The fixed fictional telephone pattern, valid/possible IBAN pattern, and test credit-card number are sensitive spans.",
+    "Department labels such as Claims, Operations, Satış, Support, and Finance are ordinary business values and are not identity findings."
+  ],
+  "unicode_cases": ["Turkish dotted/dotless I", "NFC/NFD composed accents", "Turkish letters", "emoji before masked spans"],
+  "limitations": "Ground truth covers explicitly seeded values and patterns only; it does not prove complete detection of arbitrary sensitive text."
+}

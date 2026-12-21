@@ -1,0 +1,52 @@
+{
+  "dataset": "fictional_orders",
+  "row_count": 160,
+  "sensitive_annotations": {
+    "email": {"columns": ["buyer_contact"], "embedded_rows": [0]},
+    "telephone": {"embedded_rows": [0]},
+    "tckn": {"embedded_rows": [1]},
+    "vkn": {"embedded_rows": [1]},
+    "iban": {"embedded_rows": [2]},
+    "ip_address": {"embedded_rows": [2, 6]},
+    "credit_card": {"embedded_rows": [3]}
+  },
+  "invalid_sensitive_candidates": {
+    "tckn": [4],
+    "credit_card": [3],
+    "ip_address": [4]
+  },
+  "unresolved_semantics": ["contact_note"],
+  "expected_candidate_relationships": [
+    {"kind": "functional_dependency", "columns": ["area", "fulfillment_node"]},
+    {"kind": "date_ordering", "columns": ["placed_on", "dispatched_on"]}
+  ],
+  "expected_statistical_relationships": [
+    {"kind": "spearman", "columns": ["units", "line_value"]},
+    {"kind": "cramers_v_bias_corrected", "columns": ["area", "fulfillment_node"]}
+  ],
+  "high_cardinality_identifier": "order_ref",
+  "f3_expected_domain": "commerce",
+  "f3_expected_roles": {
+    "order_ref": "direct_identifier",
+    "area": "quasi_identifier",
+    "fulfillment_node": "dimension",
+    "item_family": "dimension",
+    "units": "measure",
+    "unit_cost": "measure",
+    "line_value": "measure",
+    "placed_on": "temporal",
+    "dispatched_on": "temporal",
+    "state": "dimension",
+    "campaign_code": "quasi_identifier",
+    "buyer_contact": "direct_identifier",
+    "contact_note": "free_text",
+    "empty_field": "other",
+    "constant_flag": "dimension"
+  },
+  "f3_expected_rule_candidates": [
+    {"type": "arithmetic_dependency", "columns": ["line_value", "units", "unit_cost"]},
+    {"type": "date_ordering", "columns": ["placed_on", "dispatched_on"]},
+    {"type": "functional_dependency", "columns": ["area", "fulfillment_node"]},
+    {"type": "conditional_missingness", "condition": "state=cancelled", "target": "dispatched_on"}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "phase": "F5.2",
+  "baseline_implementation": "F5.1 source snapshot captured before synthesis changes",
+  "cases": [
+    {"name": "employee", "source_fixture": "tests/fixtures/employee_dataset.py::generate_employee_dataset(seed=42)", "source_rows": 1000, "generated_rows": [1000, 2000]},
+    {"name": "orders", "source_fixture": "tests/fixtures/order_dataset.py::generate_order_dataset(seed=73, rows=160)", "source_rows": 160, "generated_rows": [160, 320]},
+    {"name": "generalization", "source_fixture": "tests/fixtures/general_quality_dataset.py::generate_general_quality_dataset(seed=811, rows=600)", "source_rows": 600, "generated_rows": [900]}
+  ],
+  "seeds": [42, 123, 2026],
+  "profile_and_approval": "Existing offline profile helpers, fixture semantics, business-rule candidates, and existing approval selectors from tests/test_synthesis.py; all Gateway calls mocked.",
+  "evaluation": {
+    "column_shape_target": 0.9,
+    "pair_trend_target": 0.85,
+    "priority_missingness_association_similarity_target": 0.9,
+    "supported_conditional_missing_probability_max_absolute_difference": 0.05,
+    "joint_missingness_pattern_similarity_target": 0.95,
+    "minimum_source_group_rows": 20,
+    "minimum_indicator_state_rows": 10,
+    "sdmetrics_real_association_threshold": 0.0,
+    "sdmetrics_real_correlation_threshold": 0.0,
+    "date_distribution": "Existing SDMetrics KSComplement plus aggregate non-null counts/rates, absolute quantile differences in days, and IQR ratio; absolute calendar dates and range endpoints are not stored."
+  },
+  "privacy_holdout": {
+    "train_fraction": 0.8,
+    "split_seed": 2026,
+    "distance": "mixed-type normalized Manhattan: numeric features scaled by training IQR (fallback range then 1), categorical mismatch cost 1, pair distance averaged over comparable features; exclude direct identifiers and free text.",
+    "close_distance_threshold": 0.01,
+    "close_neighbor_flag_rule": "Flag if any synthetic nearest distance is <= 0.01 and the synthetic fraction at <= 0.01 exceeds the holdout fraction.",
+    "rare_combination_rule": "Flag synthetic matches to singleton categorical combinations observed in training; persist only the count.",
+    "interpretation": "Nearest-neighbor comparison is a risk screen, not proof of privacy or differential privacy."
+  },
+  "artifact_policy": "No source rows, synthetic rows, direct identifiers, raw narratives, sensitive values, or mappings are serialized; only source-code snapshots, hashes, dependency versions, benchmark configuration, aggregate scores, and aggregate nearest-neighbor distances are stored.",
+  "export_authorized": false
+}
